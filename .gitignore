@@ -1,0 +1,48 @@
+# ---------- Python ----------
+**/.venv/
+**/__pycache__/
+*.pyc
+
+# ---------- Model service ----------
+# Cadangan lama yang tidak dipakai
+model_service/best_lama.pt
+model_service/main_lama.py
+
+# ---------- Training ----------
+# Dataset, hasil pelatihan, dan bobot awal (terlalu besar / dapat diunduh ulang)
+training/ulos/
+training/ulos1280/
+training/ulos_noaug/
+training/ulos1280_noaug/
+training/ulos.zip
+training/runs/
+training/yolo26s.pt
+
+# Semua bobot model diabaikan, kecuali model final yang dipakai sistem
+*.pt
+!model_service/best.pt
+
+# ---------- Backend (Laravel) ----------
+# .env berisi kata sandi dan APP_KEY: JANGAN pernah di-commit
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/database/*.sqlite
+backend/database/*.sqlite-journal
+backend/storage/app/public/checks/
+backend/storage/logs/*.log
+
+# ---------- Aplikasi (Flutter) ----------
+app/build/
+app/.dart_tool/
+app/.idea/
+app/*.iml
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Skrip pengunggah lokal
+push_to_github.bat

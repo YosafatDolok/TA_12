@@ -1,0 +1,9 @@
+# Layanan model (FastAPI), berjalan di CPU
+# Versi sesuai lingkungan yang dipakai saat pengujian sistem
+fastapi==0.162.5
+uvicorn==0.54.0
+python-multipart==0.0.33
+pillow==13.0.0
+ultralytics==8.4.211
+torch==2.15.0
+torchvision==0.29.2

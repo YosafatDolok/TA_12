@@ -1,0 +1,8 @@
+no,skenario,diharapkan,kode_http,sesuai,keterangan,waktu_ms
+1,Foto ulos cacat,"201, Tidak Lolos QC",201,Ya,"status=Tidak Lolos QC, deteksi=4, model=yolo26s-1280-e89, ukuran=0.65 MB",6234.4
+2,Foto ulos normal,"201, Lolos QC",201,Ya,"status=Lolos QC, deteksi=0, ukuran=0.28 MB",2371.5
+3,Berkas bukan gambar (PDF),422,422,Ya,The image field must be an image.,425.2
+4,Gambar melebihi 10 MB (12.0 MB),422,422,Ya,The image field must not be greater than 10240 kilobytes.,3431.7
+5,Layanan model tidak aktif,503,503,Ya,Model service tidak dapat dihubungi.,2940.9
+6,Riwayat pemeriksaan,"200, terurut terbaru",200,Ya,"jumlah riwayat=41, terurut terbaru=True",
+7,Detail pemeriksaan,"200, data sama, foto dapat dibuka",200,Ya,"id=40, status=Tidak Lolos QC, foto HTTP 200",

@@ -1,0 +1,54 @@
+foto,label,status_api,jumlah_deteksi,status_model_langsung,sama,waktu_ms,versi_model
+20261003_105254,cacat,Lolos QC,0,Lolos QC,True,1612.8,yolo26s-1280-e89
+20261003_105340,normal,Lolos QC,0,Lolos QC,True,1884.4,yolo26s-1280-e89
+20261003_105430,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1846.5,yolo26s-1280-e89
+20261106_145841,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1438.7,yolo26s-1280-e89
+20261106_145842,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1404.2,yolo26s-1280-e89
+20261106_150555,cacat,Tidak Lolos QC,4,Tidak Lolos QC,True,1469.2,yolo26s-1280-e89
+20261106_150556,cacat,Tidak Lolos QC,4,Tidak Lolos QC,True,1439.8,yolo26s-1280-e89
+20261106_150600,cacat,Tidak Lolos QC,5,Tidak Lolos QC,True,1396.9,yolo26s-1280-e89
+20261106_150705,cacat,Tidak Lolos QC,11,Tidak Lolos QC,True,1468.3,yolo26s-1280-e89
+20261106_153228,cacat,Tidak Lolos QC,4,Tidak Lolos QC,True,1431.0,yolo26s-1280-e89
+20261106_153245,cacat,Tidak Lolos QC,3,Tidak Lolos QC,True,1450.7,yolo26s-1280-e89
+20261127_150406,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1466.5,yolo26s-1280-e89
+20261127_150501,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1419.9,yolo26s-1280-e89
+20261127_150626,cacat,Tidak Lolos QC,5,Tidak Lolos QC,True,1405.1,yolo26s-1280-e89
+20261127_150633,cacat,Tidak Lolos QC,4,Tidak Lolos QC,True,1882.4,yolo26s-1280-e89
+20261127_150651,cacat,Tidak Lolos QC,5,Tidak Lolos QC,True,2571.5,yolo26s-1280-e89
+20261127_150954,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1413.9,yolo26s-1280-e89
+20261127_151027,cacat,Lolos QC,0,Lolos QC,True,1375.0,yolo26s-1280-e89
+BM-Mesin-156-,normal,Lolos QC,0,Lolos QC,True,1435.8,yolo26s-1280-e89
+BM-Mesin-223-,normal,Lolos QC,0,Lolos QC,True,1406.8,yolo26s-1280-e89
+BM-Mesin-250-,normal,Lolos QC,0,Lolos QC,True,1402.6,yolo26s-1280-e89
+BM-Mesin-305-,normal,Lolos QC,0,Lolos QC,True,1404.7,yolo26s-1280-e89
+BM-Mesin-41-,normal,Lolos QC,0,Lolos QC,True,1497.3,yolo26s-1280-e89
+BM-Mesin-65-,normal,Lolos QC,0,Lolos QC,True,1553.3,yolo26s-1280-e89
+mangiring-44-v,normal,Lolos QC,0,Lolos QC,True,1438.0,yolo26s-1280-e89
+Ragi-Hotang-2-,normal,Tidak Lolos QC,2,Tidak Lolos QC,True,1387.9,yolo26s-1280-e89
+Ragi-Hotang-8-,normal,Tidak Lolos QC,2,Tidak Lolos QC,True,1459.1,yolo26s-1280-e89
+RHo-Tenun-188-,cacat,Tidak Lolos QC,7,Tidak Lolos QC,True,1475.7,yolo26s-1280-e89
+Sa-Tenun-108-,normal,Lolos QC,0,Lolos QC,True,1506.9,yolo26s-1280-e89
+Sa-Tenun-125-,normal,Lolos QC,0,Lolos QC,True,1481.8,yolo26s-1280-e89
+Sa-Tenun-180-,normal,Lolos QC,0,Lolos QC,True,1446.8,yolo26s-1280-e89
+Sa-Tenun-231-,normal,Lolos QC,0,Lolos QC,True,1439.6,yolo26s-1280-e89
+Sa-Tenun-282-,normal,Lolos QC,0,Lolos QC,True,1465.7,yolo26s-1280-e89
+Sa-Tenun-60-,normal,Lolos QC,0,Lolos QC,True,1440.6,yolo26s-1280-e89
+Sa-Tenun-89-,normal,Tidak Lolos QC,1,Tidak Lolos QC,True,1423.3,yolo26s-1280-e89
+sadum-36-,normal,Lolos QC,0,Lolos QC,True,1627.1,yolo26s-1280-e89
+Sadum-Angkola-2-,normal,Lolos QC,0,Lolos QC,True,1407.8,yolo26s-1280-e89
+Si-Tenun-11-,cacat,Lolos QC,0,Lolos QC,True,1404.1,yolo26s-1280-e89
+Si-Tenun-184-,normal,Lolos QC,0,Lolos QC,True,1471.1,yolo26s-1280-e89
+Sibolang-8-,normal,Tidak Lolos QC,1,Tidak Lolos QC,True,1421.3,yolo26s-1280-e89
+ulos003_img01,cacat,Lolos QC,0,Lolos QC,True,1504.1,yolo26s-1280-e89
+ulos004_img01,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1412.8,yolo26s-1280-e89
+ulos009_img01,cacat,Lolos QC,0,Lolos QC,True,1408.9,yolo26s-1280-e89
+ulos043_img01,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1443.8,yolo26s-1280-e89
+ulos049_img01,cacat,Tidak Lolos QC,11,Tidak Lolos QC,True,1418.6,yolo26s-1280-e89
+ulos051_img01,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1369.0,yolo26s-1280-e89
+ulos077_img01,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1442.3,yolo26s-1280-e89
+ulos091_img01,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1434.8,yolo26s-1280-e89
+ulos096_img01_jpeg.rf.ddfeb0a0a0604878efbb5f87fdf5da32.jpg,cacat,Tidak Lolos QC,3,Tidak Lolos QC,True,2263.4,yolo26s-1280-e89
+ulos097_img01,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1594.4,yolo26s-1280-e89
+ulos104_img01,cacat,Tidak Lolos QC,1,Tidak Lolos QC,True,1419.4,yolo26s-1280-e89
+ulos143_img01,cacat,Tidak Lolos QC,2,Tidak Lolos QC,True,1416.8,yolo26s-1280-e89
+ulos149_img02_jpeg.rf.3887d54d8e1dce69492ce3ea5c006e8c.jpg,cacat,Lolos QC,0,Lolos QC,True,1799.8,yolo26s-1280-e89
