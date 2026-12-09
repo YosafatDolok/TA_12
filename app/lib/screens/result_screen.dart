@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
+import '../widgets/batak_ornament.dart';
 import '../models/check_result.dart';
 
 Color defectColor(String defect) {
   switch (defect) {
     case 'lidi lepas':
-      return const Color(0xFFE65100); // Deep Orange
+      return const Color(0xFFE65100); // oranye
     case 'warna tidak konsisten':
-      return const Color(0xFF0277BD); // Deep Blue / Cyan
+      return const Color(0xFF0277BD); // biru
     default:
-      return const Color(0xFFC2185B); // Crimson / Rose (motif tidak simetris)
+      return const Color(0xFFC2185B); // merah muda
   }
 }
 
@@ -21,7 +22,28 @@ class ResultScreen extends StatefulWidget {
 }
 
 class _ResultScreenState extends State<ResultScreen> {
+  static const double _minConf = 0.5;
   int? _selectedIdx;
+  bool _onlyConfident = false; // tampilkan hanya deteksi dengan confidence >= 50%
+  bool _showBoxes = true;
+
+  List<int> get _visible => [
+        for (int i = 0; i < widget.result.detections.length; i++)
+          if (!_onlyConfident || widget.result.detections[i].confidence >= _minConf) i,
+      ];
+
+  void _openZoom() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => PhotoZoomScreen(
+          result: widget.result,
+          visible: _showBoxes ? _visible.toSet() : <int>{},
+          selectedIndex: _selectedIdx,
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +51,7 @@ class _ResultScreenState extends State<ResultScreen> {
     final statusColor = passed ? const Color(0xFF2E7D32) : const Color(0xFFB71C1C);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Hasil QC')),
+      appBar: batakAppBar(title: 'Hasil QC'),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -63,7 +85,7 @@ class _ResultScreenState extends State<ResultScreen> {
                       ),
                       Text(
                         passed
-                            ? 'Kain memenuhi standar mutu.'
+                            ? 'Tidak ditemukan cacat pada bagian kain yang difoto. Periksa juga bagian dan sisi kain lainnya.'
                             : 'Ditemukan ${widget.result.detections.length} titik cacat tenunan.',
                         style: TextStyle(
                           fontSize: 13,
@@ -78,8 +100,48 @@ class _ResultScreenState extends State<ResultScreen> {
           ),
           const SizedBox(height: 16),
 
-          // Foto dengan Bounding Box & Label Persentase
-          ClipRRect(
+          // Pengaturan tampilan kotak deteksi
+          if (widget.result.detections.isNotEmpty) ...[
+            Wrap(
+              spacing: 8,
+              runSpacing: 4,
+              children: [
+                FilterChip(
+                  label: const Text('Hanya ≥ 50%'),
+                  selected: _onlyConfident,
+                  onSelected: (v) => setState(() {
+                    _onlyConfident = v;
+                    if (_selectedIdx != null && !_visible.contains(_selectedIdx)) _selectedIdx = null;
+                  }),
+                  selectedColor: BatakColors.black,
+                  checkmarkColor: BatakColors.white,
+                  labelStyle: TextStyle(
+                    color: _onlyConfident ? BatakColors.white : BatakColors.black,
+                    fontWeight: FontWeight.w600,
+                    fontSize: 12.5,
+                  ),
+                ),
+                FilterChip(
+                  label: const Text('Tampilkan kotak'),
+                  selected: _showBoxes,
+                  onSelected: (v) => setState(() => _showBoxes = v),
+                  selectedColor: BatakColors.black,
+                  checkmarkColor: BatakColors.white,
+                  labelStyle: TextStyle(
+                    color: _showBoxes ? BatakColors.white : BatakColors.black,
+                    fontWeight: FontWeight.w600,
+                    fontSize: 12.5,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+          ],
+
+          // Foto dengan Bounding Box & Label Persentase (ketuk untuk memperbesar)
+          GestureDetector(
+            onTap: _openZoom,
+            child: ClipRRect(
             borderRadius: BorderRadius.circular(8),
             child: Container(
               color: Colors.black12,
@@ -120,12 +182,34 @@ class _ResultScreenState extends State<ResultScreen> {
                       painter: BoxPainter(
                         widget.result.detections,
                         selectedIndex: _selectedIdx,
+                        visible: _showBoxes ? _visible.toSet() : <int>{},
+                      ),
+                    ),
+                  ),
+                  Positioned(
+                    right: 8,
+                    bottom: 8,
+                    child: Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      decoration: BoxDecoration(
+                        color: Colors.black54,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: const Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(Icons.zoom_in, color: Colors.white, size: 16),
+                          SizedBox(width: 4),
+                          Text('Ketuk untuk memperbesar',
+                              style: TextStyle(color: Colors.white, fontSize: 11)),
+                        ],
                       ),
                     ),
                   ),
                 ],
               ),
             ),
+          ),
           ),
           const SizedBox(height: 16),
 
@@ -143,7 +227,9 @@ class _ResultScreenState extends State<ResultScreen> {
               ),
               if (widget.result.detections.isNotEmpty)
                 Text(
-                  '${widget.result.detections.length} titik',
+                  _onlyConfident
+                      ? '${_visible.length} dari ${widget.result.detections.length} titik'
+                      : '${widget.result.detections.length} titik',
                   style: const TextStyle(fontSize: 13, color: Colors.black54),
                 ),
             ],
@@ -173,7 +259,15 @@ class _ResultScreenState extends State<ResultScreen> {
                 style: TextStyle(fontSize: 12, color: Colors.black54),
               ),
             ),
-            for (int i = 0; i < widget.result.detections.length; i++) ...[
+            if (_visible.isEmpty)
+              const Padding(
+                padding: EdgeInsets.symmetric(vertical: 8),
+                child: Text(
+                  'Tidak ada deteksi dengan confidence 50% atau lebih. Matikan filter untuk melihat semua deteksi.',
+                  style: TextStyle(fontSize: 12.5, color: Colors.black54),
+                ),
+              ),
+            for (final i in _visible) ...[
               _buildDefectItem(
                 detection: widget.result.detections[i],
                 index: i,
@@ -294,12 +388,14 @@ class _ResultScreenState extends State<ResultScreen> {
 class BoxPainter extends CustomPainter {
   final List<Detection> detections;
   final int? selectedIndex;
+  final Set<int>? visible; // null = semua kotak digambar
 
-  BoxPainter(this.detections, {this.selectedIndex});
+  BoxPainter(this.detections, {this.selectedIndex, this.visible});
 
   @override
   void paint(Canvas canvas, Size size) {
     for (int i = 0; i < detections.length; i++) {
+      if (visible != null && !visible!.contains(i)) continue;
       final d = detections[i];
       final isSelected = selectedIndex == i;
       final color = defectColor(d.defect);
@@ -333,7 +429,7 @@ class BoxPainter extends CustomPainter {
         canvas.drawRect(rect.inflate(2), outerPaint);
       }
 
-      // 3. Label Nomor & Persentase Akurasi di pojok atas kotak
+      // 3. label nomor & persentase di pojok atas kotak
       final percent = (d.confidence * 100).round();
       final labelText = '#${i + 1} $percent%';
 
@@ -384,6 +480,69 @@ class BoxPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant BoxPainter old) =>
-      old.detections != detections || old.selectedIndex != selectedIndex;
+  bool shouldRepaint(covariant BoxPainter old) => true;
+}
+
+/// Halaman foto layar penuh: cubit (pinch) untuk memperbesar, geser untuk berpindah.
+class PhotoZoomScreen extends StatelessWidget {
+  final CheckResult result;
+  final Set<int> visible;
+  final int? selectedIndex;
+
+  const PhotoZoomScreen({
+    super.key,
+    required this.result,
+    required this.visible,
+    this.selectedIndex,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.black,
+      appBar: AppBar(
+        backgroundColor: Colors.black,
+        foregroundColor: Colors.white,
+        title: const Text('Foto Hasil QC'),
+      ),
+      body: Column(
+        children: [
+          Expanded(
+            child: InteractiveViewer(
+              minScale: 1,
+              maxScale: 8,
+              child: Center(
+                child: Stack(
+                  children: [
+                    Image.network(
+                      result.imageUrl,
+                      width: double.infinity,
+                      fit: BoxFit.fitWidth,
+                    ),
+                    Positioned.fill(
+                      child: CustomPaint(
+                        painter: BoxPainter(
+                          result.detections,
+                          selectedIndex: selectedIndex,
+                          visible: visible,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+          const Padding(
+            padding: EdgeInsets.all(12),
+            child: Text(
+              'Cubit dengan dua jari untuk memperbesar, geser untuk melihat bagian lain.',
+              textAlign: TextAlign.center,
+              style: TextStyle(color: Colors.white70, fontSize: 12),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }

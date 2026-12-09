@@ -5,17 +5,30 @@ namespace App\Http\Controllers;
 use App\Models\Check;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Storage;
 
 class CheckController extends Controller
 {
-    // POST /api/check : receive a photo, ask the model, save the result
+    private const MIN_SIDE = 640;
+
+    // POST /api/check: terima foto, kirim ke model, simpan hasil
     public function store(Request $request)
     {
         $request->validate([
-            'image' => 'required|image|max:10240', // images only, up to 10 MB
+            'image' => 'required|image|max:10240', // gambar, maks 10 MB
         ]);
 
         $file = $request->file('image');
+
+        // sisi terpanjang minimal 640 px
+        [$w, $h] = getimagesize($file->getRealPath()) ?: [0, 0];
+        if (max($w, $h) < self::MIN_SIDE) {
+            return response()->json([
+                'code' => 'low_resolution',
+                'message' => "Resolusi foto terlalu kecil ({$w} x {$h} piksel). Gunakan foto dengan sisi terpanjang minimal " . self::MIN_SIDE . ' piksel.',
+            ], 422);
+        }
+
         $path = $file->store('checks', 'public');
 
         try {
@@ -32,7 +45,17 @@ class CheckController extends Controller
 
         $result = $response->json();
 
+        // tidak ada ulos di foto, jangan disimpan
+        if (($result['status'] ?? '') === 'Tidak Ada Ulos') {
+            Storage::disk('public')->delete($path);
+            return response()->json([
+                'code' => 'no_ulos',
+                'message' => 'Kain ulos tidak terdeteksi pada foto. Pastikan kain ulos terlihat jelas dan memenuhi sebagian besar foto, lalu coba lagi.',
+            ], 422);
+        }
+
         $check = Check::create([
+            'user_id'       => $request->user()->id,
             'image_path'    => $path,
             'status'        => $result['status'],
             'detections'    => $result['detections'],
@@ -42,15 +65,40 @@ class CheckController extends Controller
         return response()->json($this->format($check), 201);
     }
 
-    // GET /api/checks : history, newest first
-    public function index()
+    // GET /api/checks: riwayat milik akun yang login, terbaru dulu
+    // opsional: ?status=... dan ?page=&per_page=
+    public function index(Request $request)
     {
-        return Check::latest()->get()->map(fn ($c) => $this->format($c));
+        $request->validate([
+            'status'   => 'nullable|in:Lolos QC,Tidak Lolos QC',
+            'page'     => 'nullable|integer|min:1',
+            'per_page' => 'nullable|integer|min:1|max:100',
+        ]);
+
+        $query = Check::where('user_id', $request->user()->id)->latest();
+        if ($request->filled('status')) {
+            $query->where('status', $request->query('status'));
+        }
+
+        if (! $request->has('page')) {
+            return $query->get()->map(fn ($c) => $this->format($c));
+        }
+
+        $page = $query->paginate((int) $request->query('per_page', 20));
+
+        return [
+            'data'         => collect($page->items())->map(fn ($c) => $this->format($c))->values(),
+            'current_page' => $page->currentPage(),
+            'last_page'    => $page->lastPage(),
+            'total'        => $page->total(),
+        ];
     }
 
-    // GET /api/checks/{id} : one check
-    public function show(Check $check)
+    // GET /api/checks/{id}: satu data, hanya milik sendiri
+    public function show(Request $request, Check $check)
     {
+        abort_if((int) $check->user_id !== (int) $request->user()->id, 404);
+
         return $this->format($check);
     }
 

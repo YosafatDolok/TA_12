@@ -1,0 +1,49 @@
+# Ulos QC: Caddy (HTTPS) -> Laravel -> FastAPI + YOLO26s
+# Jalankan dari folder deploy/:  docker compose up -d --build
+services:
+  model:
+    build: ../model_service
+    restart: always
+    environment:
+      OMP_NUM_THREADS: "2"
+
+  backend:
+    build: ../backend
+    restart: always
+    depends_on:
+      - model
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY}
+      APP_URL: https://${DOMAIN}
+      ASSET_URL: https://${DOMAIN}
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /app/data/database.sqlite
+      MODEL_SERVICE_URL: http://model:8000
+      LOG_CHANNEL: stderr
+      PHP_CLI_SERVER_WORKERS: "4"
+    volumes:
+      - backend_data:/app/data
+      - backend_photos:/app/storage/app/public
+
+  caddy:
+    image: caddy:2
+    restart: always
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  backend_data:
+  backend_photos:
+  caddy_data:
+  caddy_config:

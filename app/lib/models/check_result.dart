@@ -1,7 +1,7 @@
 class Detection {
   final String defect;
   final double confidence;
-  final List<double> box; // [x1, y1, x2, y2] as fractions of the photo (0 to 1)
+  final List<double> box; // [x1, y1, x2, y2], nilai 0-1
 
   Detection({required this.defect, required this.confidence, required this.box});
 

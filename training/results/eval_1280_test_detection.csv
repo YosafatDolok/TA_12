@@ -1,0 +1,5 @@
+kelas,precision,recall,mAP50,mAP50_95,f1
+semua,0.2236,0.0944,0.0966,0.0415,0.1328
+lidi lepas,0.1714,0.0333,0.0124,0.0038,0.0558
+motif tidak simetris,0.0,0.0,0.0013,0.0005,0.0
+warna tidak konsisten,0.4996,0.25,0.2759,0.1202,0.3332

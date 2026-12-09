@@ -1,9 +1,13 @@
+import 'dart:async';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import '../services/api_service.dart';
+import '../services/auth_service.dart';
+import 'login_screen.dart';
 import 'result_screen.dart';
 import 'history_screen.dart';
+import '../widgets/batak_ornament.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -21,9 +25,66 @@ class _HomeScreenState extends State<HomeScreen> {
     final picked = await _picker.pickImage(
       source: source,
       imageQuality: 90,
-      maxWidth: 2000, // keeps the upload reasonably small
+      maxWidth: 2000, // biar file tidak terlalu besar
     );
-    if (picked != null) setState(() => _image = File(picked.path));
+    if (picked == null) return;
+
+    // sisi terpanjang minimal 640 px
+    final file = File(picked.path);
+    int w = 0, h = 0;
+    try {
+      final decoded = await decodeImageFromList(await file.readAsBytes());
+      w = decoded.width;
+      h = decoded.height;
+      decoded.dispose();
+    } catch (_) {
+      // format tidak bisa dibaca di HP, biar backend yang cek
+    }
+    if (!mounted) return;
+    if (w > 0 && (w > h ? w : h) < minSide) {
+      _showPhotoProblemDialog(
+        icon: Icons.photo_size_select_small,
+        title: 'Resolusi Foto Terlalu Kecil',
+        message: 'Foto berukuran $w x $h piksel. Gunakan foto dengan sisi terpanjang minimal $minSide piksel, '
+            'misalnya foto langsung dari kamera, bukan foto kiriman atau hasil unduhan yang sudah diperkecil.',
+      );
+      return;
+    }
+    setState(() => _image = file);
+  }
+
+  static const int minSide = 640;
+
+  Future<void> _confirmLogout() async {
+    final yes = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+        title: const Text('Keluar dari Akun?'),
+        content: Text('Anda masuk sebagai ${AuthService.email ?? '-'}. '
+            'Riwayat tetap tersimpan dan dapat dilihat lagi setelah masuk kembali.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, false),
+            style: TextButton.styleFrom(foregroundColor: BatakColors.black),
+            child: const Text('Batal'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(ctx, true),
+            style: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10)),
+            child: const Text('Keluar'),
+          ),
+        ],
+      ),
+    );
+    if (yes != true) return;
+    await AuthService.logout();
+    if (!mounted) return;
+    Navigator.pushAndRemoveUntil(
+      context,
+      MaterialPageRoute(builder: (_) => const LoginScreen()),
+      (_) => false,
+    );
   }
 
   Future<void> _check() async {
@@ -36,14 +97,133 @@ class _HomeScreenState extends State<HomeScreen> {
         context,
         MaterialPageRoute(builder: (_) => ResultScreen(result: result)),
       );
+    } on PhotoRejectedException catch (e) {
+      if (!mounted) return;
+      if (e.code == 'no_ulos') {
+        _showPhotoProblemDialog(
+          icon: Icons.hide_image_outlined,
+          title: 'Kain Ulos Tidak Terdeteksi',
+          message: e.message.replaceFirst(RegExp(r'^Kain ulos tidak terdeteksi pada foto\.\s*'), ''),
+        );
+      } else {
+        _showPhotoProblemDialog(
+          icon: Icons.photo_size_select_small,
+          title: 'Resolusi Foto Terlalu Kecil',
+          message: e.message,
+        );
+      }
+    } on SessionExpiredException {
+      // sudah dialihkan ke halaman Masuk
     } catch (e) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(e.toString().replaceFirst('Exception: ', ''))),
+        SnackBar(
+          behavior: SnackBarBehavior.floating,
+          backgroundColor: BatakColors.black,
+          content: Row(
+            children: [
+              const Icon(Icons.error_outline, color: Colors.white),
+              const SizedBox(width: 12),
+              Expanded(child: Text(_errorText(e))),
+            ],
+          ),
+        ),
       );
     } finally {
       if (mounted) setState(() => _loading = false);
     }
+  }
+
+  String _errorText(Object e) {
+    final s = e.toString();
+    if (e is SocketException || s.contains('ClientException') || s.contains('SocketException')) {
+      return 'Tidak dapat terhubung ke server. Pastikan HP dan laptop memakai Wi-Fi yang sama.';
+    }
+    if (e is TimeoutException) return 'Server terlalu lama merespons. Coba lagi.';
+    return s.replaceFirst('Exception: ', '');
+  }
+
+  void _showPhotoProblemDialog({required IconData icon, required String title, required String message}) {
+    showDialog(
+      context: context,
+      builder: (ctx) => Dialog(
+        insetPadding: const EdgeInsets.symmetric(horizontal: 28),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        clipBehavior: Clip.antiAlias,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              width: double.infinity,
+              color: BatakColors.black,
+              padding: const EdgeInsets.only(top: 20),
+              child: Column(
+                children: [
+                  Container(
+                    width: 64,
+                    height: 64,
+                    decoration: BoxDecoration(
+                      color: BatakColors.red,
+                      shape: BoxShape.circle,
+                      border: Border.all(color: Colors.white, width: 2),
+                    ),
+                    child: Icon(icon, color: Colors.white, size: 32),
+                  ),
+                  const SizedBox(height: 16),
+                  const GorgaBand(height: 12),
+                ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(24, 20, 24, 8),
+              child: Column(
+                children: [
+                  Text(
+                    title,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold, color: BatakColors.black),
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    message,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(fontSize: 14, height: 1.4, color: Color(0xFF48484A)),
+                  ),
+                ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  ElevatedButton.icon(
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: BatakColors.red,
+                      foregroundColor: Colors.white,
+                      padding: const EdgeInsets.symmetric(vertical: 14),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                    ),
+                    icon: const Icon(Icons.photo_camera),
+                    label: const Text('Foto Ulang'),
+                    onPressed: () {
+                      Navigator.pop(ctx);
+                      _pick(ImageSource.camera);
+                    },
+                  ),
+                  const SizedBox(height: 8),
+                  TextButton(
+                    style: TextButton.styleFrom(foregroundColor: BatakColors.black),
+                    onPressed: () => Navigator.pop(ctx),
+                    child: const Text('Tutup'),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   void _showHelpDialog() {
@@ -56,7 +236,7 @@ class _HomeScreenState extends State<HomeScreen> {
             Icon(Icons.info_outline, color: Color(0xFF8B1E2D)),
             SizedBox(width: 8),
             Text(
-              'Panduan Ulos QC',
+              'Panduan Mata Tonun',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
           ],
@@ -78,6 +258,7 @@ class _HomeScreenState extends State<HomeScreen> {
               const Text('1. Ambil foto Ulos via Kamera atau pilih dari Galeri.'),
               const Text('2. Tekan tombol "Periksa Tenunan" untuk analisis AI.'),
               const Text('3. Lihat status kelulusan (Lolos / Tidak Lolos) beserta kotak cacat (#1, #2) dan persentasenya.'),
+              const Text('4. Hasil hanya berlaku untuk bagian kain yang terlihat di foto. Untuk kain panjang, foto dan periksa per bagian; periksa juga sisi belakang kain.'),
               const Divider(height: 24),
               const Text(
                 'Jenis Cacat yang Dideteksi:',
@@ -180,8 +361,8 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Ulos QC'),
+      appBar: batakAppBar(
+        title: 'Mata Tonun',
         actions: [
           IconButton(
             icon: const Icon(Icons.help_outline),
@@ -196,13 +377,71 @@ class _HomeScreenState extends State<HomeScreen> {
               MaterialPageRoute(builder: (_) => const HistoryScreen()),
             ),
           ),
+          IconButton(
+            icon: const Icon(Icons.logout),
+            tooltip: 'Keluar',
+            onPressed: _confirmLogout,
+          ),
         ],
       ),
-      body: SingleChildScrollView(
+      body: GorgaBackground(
+        child: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            // Kepala halaman bercorak
+            Container(
+              decoration: BoxDecoration(
+                color: BatakColors.black,
+                borderRadius: BorderRadius.circular(10),
+              ),
+              clipBehavior: Clip.antiAlias,
+              child: Column(
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(14, 14, 14, 12),
+                    child: Row(
+                      children: [
+                        const UlosLogo(size: 52),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Text(
+                                'Pemeriksaan Mutu Ulos',
+                                style: TextStyle(
+                                  color: BatakColors.white,
+                                  fontSize: 17,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                              const SizedBox(height: 4),
+                              const Text(
+                                'Deteksi lidi lepas, warna tidak konsisten, dan motif tidak simetris',
+                                style: TextStyle(color: Colors.white70, fontSize: 12.5, height: 1.3),
+                              ),
+                              if (AuthService.name != null) ...[
+                                const SizedBox(height: 6),
+                                Text(
+                                  'Masuk sebagai ${AuthService.name}',
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(color: Colors.white54, fontSize: 12),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const GorgaBand(height: 10),
+                ],
+              ),
+            ),
+            const SizedBox(height: 14),
             // Area Foto / Placeholder
             Container(
               height: 270,
@@ -314,6 +553,20 @@ class _HomeScreenState extends State<HomeScreen> {
                   : const Icon(Icons.search),
               label: Text(_loading ? 'Memeriksa Kain...' : 'Periksa Tenunan'),
             ),
+            const SizedBox(height: 8),
+            const Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.info_outline, size: 15, color: Colors.black54),
+                SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    'Aplikasi hanya memeriksa cacat pada kain ulos. Foto selain ulos dapat memberikan hasil yang tidak tepat.',
+                    style: TextStyle(fontSize: 12, color: Colors.black54, height: 1.3),
+                  ),
+                ),
+              ],
+            ),
 
             if (_image == null) ...[
               const SizedBox(height: 6),
@@ -332,8 +585,12 @@ class _HomeScreenState extends State<HomeScreen> {
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
                 color: Colors.white,
-                borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: const Color(0xFFE5E5EA)),
+                border: const Border(
+                  left: BorderSide(color: BatakColors.red, width: 4),
+                  top: BorderSide(color: BatakColors.border),
+                  right: BorderSide(color: BatakColors.border),
+                  bottom: BorderSide(color: BatakColors.border),
+                ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -367,11 +624,22 @@ class _HomeScreenState extends State<HomeScreen> {
                     number: '3',
                     text: 'Arahkan kamera ke bagian tengah kain.',
                   ),
+                  const SizedBox(height: 8),
+                  _buildTipItem(
+                    number: '4',
+                    text: 'Jika kain tidak muat dalam satu foto, periksa per bagian hingga seluruh kain dan kedua sisinya terperiksa.',
+                  ),
+                  const SizedBox(height: 8),
+                  _buildTipItem(
+                    number: '5',
+                    text: 'Gunakan foto langsung dari kamera. Foto dengan sisi terpanjang kurang dari 640 piksel tidak dapat diperiksa.',
+                  ),
                 ],
               ),
             ),
           ],
         ),
+      ),
       ),
     );
   }

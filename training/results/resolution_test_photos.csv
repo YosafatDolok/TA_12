@@ -1,0 +1,213 @@
+skala,foto,label,conf_tertinggi,keputusan,subset_bersih
+1.0,20261003_105254,cacat,0.0,Lolos QC,True
+1.0,20261003_105340,normal,0.0,Lolos QC,False
+1.0,20261003_105430,cacat,0.0,Lolos QC,False
+1.0,20261106_145841,cacat,0.0184,Tidak Lolos QC,False
+1.0,20261106_145842,cacat,0.036,Tidak Lolos QC,False
+1.0,20261106_150555,cacat,0.296,Tidak Lolos QC,False
+1.0,20261106_150556,cacat,0.0738,Tidak Lolos QC,False
+1.0,20261106_150600,cacat,0.1202,Tidak Lolos QC,False
+1.0,20261106_150705,cacat,0.1553,Tidak Lolos QC,False
+1.0,20261106_153228,cacat,0.1188,Tidak Lolos QC,False
+1.0,20261106_153245,cacat,0.0119,Tidak Lolos QC,False
+1.0,20261127_150406,cacat,0.0609,Tidak Lolos QC,False
+1.0,20261127_150501,cacat,0.8105,Tidak Lolos QC,False
+1.0,20261127_150626,cacat,0.0277,Tidak Lolos QC,False
+1.0,20261127_150633,cacat,0.596,Tidak Lolos QC,False
+1.0,20261127_150651,cacat,0.4485,Tidak Lolos QC,False
+1.0,20261127_150954,cacat,0.0174,Tidak Lolos QC,False
+1.0,20261127_151027,cacat,0.0304,Tidak Lolos QC,False
+1.0,BM-Mesin-156-,normal,0.0,Lolos QC,True
+1.0,BM-Mesin-223-,normal,0.0,Lolos QC,True
+1.0,BM-Mesin-250-,normal,0.0,Lolos QC,True
+1.0,BM-Mesin-305-,normal,0.0,Lolos QC,True
+1.0,BM-Mesin-41-,normal,0.0,Lolos QC,True
+1.0,BM-Mesin-65-,normal,0.0,Lolos QC,True
+1.0,mangiring-44-v,normal,0.0,Lolos QC,True
+1.0,Ragi-Hotang-2-,normal,0.0226,Tidak Lolos QC,True
+1.0,Ragi-Hotang-8-,normal,0.0255,Tidak Lolos QC,True
+1.0,RHo-Tenun-188-,cacat,0.2044,Tidak Lolos QC,True
+1.0,Sa-Tenun-108-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-125-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-180-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-231-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-282-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-60-,normal,0.0,Lolos QC,True
+1.0,Sa-Tenun-89-,normal,0.0471,Tidak Lolos QC,True
+1.0,sadum-36-,normal,0.0,Lolos QC,True
+1.0,Sadum-Angkola-2-,normal,0.0,Lolos QC,True
+1.0,Si-Tenun-11-,cacat,0.0,Lolos QC,True
+1.0,Si-Tenun-184-,normal,0.0,Lolos QC,True
+1.0,Sibolang-8-,normal,0.1123,Tidak Lolos QC,True
+1.0,ulos003_img01,cacat,0.0,Lolos QC,False
+1.0,ulos004_img01,cacat,0.1535,Tidak Lolos QC,False
+1.0,ulos009_img01,cacat,0.0,Lolos QC,True
+1.0,ulos043_img01,cacat,0.4352,Tidak Lolos QC,True
+1.0,ulos049_img01,cacat,0.3247,Tidak Lolos QC,True
+1.0,ulos051_img01,cacat,0.0,Lolos QC,True
+1.0,ulos077_img01,cacat,0.0,Lolos QC,True
+1.0,ulos091_img01,cacat,0.4318,Tidak Lolos QC,True
+1.0,ulos096_img01,cacat,0.3129,Tidak Lolos QC,True
+1.0,ulos097_img01,cacat,0.0454,Tidak Lolos QC,True
+1.0,ulos104_img01,cacat,0.0116,Tidak Lolos QC,True
+1.0,ulos143_img01,cacat,0.0218,Tidak Lolos QC,True
+1.0,ulos149_img02,cacat,0.0309,Tidak Lolos QC,False
+0.75,20261003_105254,cacat,0.0,Lolos QC,True
+0.75,20261003_105340,normal,0.0,Lolos QC,False
+0.75,20261003_105430,cacat,0.0,Lolos QC,False
+0.75,20261106_145841,cacat,0.0215,Tidak Lolos QC,False
+0.75,20261106_145842,cacat,0.0319,Tidak Lolos QC,False
+0.75,20261106_150555,cacat,0.3569,Tidak Lolos QC,False
+0.75,20261106_150556,cacat,0.0532,Tidak Lolos QC,False
+0.75,20261106_150600,cacat,0.1269,Tidak Lolos QC,False
+0.75,20261106_150705,cacat,0.1161,Tidak Lolos QC,False
+0.75,20261106_153228,cacat,0.1391,Tidak Lolos QC,False
+0.75,20261106_153245,cacat,0.0,Lolos QC,False
+0.75,20261127_150406,cacat,0.1381,Tidak Lolos QC,False
+0.75,20261127_150501,cacat,0.8273,Tidak Lolos QC,False
+0.75,20261127_150626,cacat,0.045,Tidak Lolos QC,False
+0.75,20261127_150633,cacat,0.5777,Tidak Lolos QC,False
+0.75,20261127_150651,cacat,0.4664,Tidak Lolos QC,False
+0.75,20261127_150954,cacat,0.0297,Tidak Lolos QC,False
+0.75,20261127_151027,cacat,0.0117,Tidak Lolos QC,False
+0.75,BM-Mesin-156-,normal,0.0,Lolos QC,True
+0.75,BM-Mesin-223-,normal,0.0,Lolos QC,True
+0.75,BM-Mesin-250-,normal,0.0,Lolos QC,True
+0.75,BM-Mesin-305-,normal,0.0,Lolos QC,True
+0.75,BM-Mesin-41-,normal,0.0,Lolos QC,True
+0.75,BM-Mesin-65-,normal,0.0,Lolos QC,True
+0.75,mangiring-44-v,normal,0.0,Lolos QC,True
+0.75,Ragi-Hotang-2-,normal,0.1325,Tidak Lolos QC,True
+0.75,Ragi-Hotang-8-,normal,0.0,Lolos QC,True
+0.75,RHo-Tenun-188-,cacat,0.6662,Tidak Lolos QC,True
+0.75,Sa-Tenun-108-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-125-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-180-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-231-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-282-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-60-,normal,0.0,Lolos QC,True
+0.75,Sa-Tenun-89-,normal,0.0127,Tidak Lolos QC,True
+0.75,sadum-36-,normal,0.0337,Tidak Lolos QC,True
+0.75,Sadum-Angkola-2-,normal,0.0,Lolos QC,True
+0.75,Si-Tenun-11-,cacat,0.0,Lolos QC,True
+0.75,Si-Tenun-184-,normal,0.0,Lolos QC,True
+0.75,Sibolang-8-,normal,0.1321,Tidak Lolos QC,True
+0.75,ulos003_img01,cacat,0.0116,Tidak Lolos QC,False
+0.75,ulos004_img01,cacat,0.2508,Tidak Lolos QC,False
+0.75,ulos009_img01,cacat,0.0,Lolos QC,True
+0.75,ulos043_img01,cacat,0.3957,Tidak Lolos QC,True
+0.75,ulos049_img01,cacat,0.3913,Tidak Lolos QC,True
+0.75,ulos051_img01,cacat,0.0252,Tidak Lolos QC,True
+0.75,ulos077_img01,cacat,0.013,Tidak Lolos QC,True
+0.75,ulos091_img01,cacat,0.2349,Tidak Lolos QC,True
+0.75,ulos096_img01,cacat,0.334,Tidak Lolos QC,True
+0.75,ulos097_img01,cacat,0.0632,Tidak Lolos QC,True
+0.75,ulos104_img01,cacat,0.0114,Tidak Lolos QC,True
+0.75,ulos143_img01,cacat,0.0,Lolos QC,True
+0.75,ulos149_img02,cacat,0.0,Lolos QC,False
+0.5,20261003_105254,cacat,0.0,Lolos QC,True
+0.5,20261003_105340,normal,0.0,Lolos QC,False
+0.5,20261003_105430,cacat,0.0,Lolos QC,False
+0.5,20261106_145841,cacat,0.019,Tidak Lolos QC,False
+0.5,20261106_145842,cacat,0.0191,Tidak Lolos QC,False
+0.5,20261106_150555,cacat,0.2555,Tidak Lolos QC,False
+0.5,20261106_150556,cacat,0.0287,Tidak Lolos QC,False
+0.5,20261106_150600,cacat,0.0935,Tidak Lolos QC,False
+0.5,20261106_150705,cacat,0.1229,Tidak Lolos QC,False
+0.5,20261106_153228,cacat,0.1036,Tidak Lolos QC,False
+0.5,20261106_153245,cacat,0.0156,Tidak Lolos QC,False
+0.5,20261127_150406,cacat,0.1327,Tidak Lolos QC,False
+0.5,20261127_150501,cacat,0.8102,Tidak Lolos QC,False
+0.5,20261127_150626,cacat,0.079,Tidak Lolos QC,False
+0.5,20261127_150633,cacat,0.5412,Tidak Lolos QC,False
+0.5,20261127_150651,cacat,0.4635,Tidak Lolos QC,False
+0.5,20261127_150954,cacat,0.0155,Tidak Lolos QC,False
+0.5,20261127_151027,cacat,0.0,Lolos QC,False
+0.5,BM-Mesin-156-,normal,0.0,Lolos QC,True
+0.5,BM-Mesin-223-,normal,0.0,Lolos QC,True
+0.5,BM-Mesin-250-,normal,0.0,Lolos QC,True
+0.5,BM-Mesin-305-,normal,0.0,Lolos QC,True
+0.5,BM-Mesin-41-,normal,0.0,Lolos QC,True
+0.5,BM-Mesin-65-,normal,0.0,Lolos QC,True
+0.5,mangiring-44-v,normal,0.0,Lolos QC,True
+0.5,Ragi-Hotang-2-,normal,0.0493,Tidak Lolos QC,True
+0.5,Ragi-Hotang-8-,normal,0.0,Lolos QC,True
+0.5,RHo-Tenun-188-,cacat,0.8778,Tidak Lolos QC,True
+0.5,Sa-Tenun-108-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-125-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-180-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-231-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-282-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-60-,normal,0.0,Lolos QC,True
+0.5,Sa-Tenun-89-,normal,0.0,Lolos QC,True
+0.5,sadum-36-,normal,0.0,Lolos QC,True
+0.5,Sadum-Angkola-2-,normal,0.0,Lolos QC,True
+0.5,Si-Tenun-11-,cacat,0.0,Lolos QC,True
+0.5,Si-Tenun-184-,normal,0.0,Lolos QC,True
+0.5,Sibolang-8-,normal,0.0882,Tidak Lolos QC,True
+0.5,ulos003_img01,cacat,0.0247,Tidak Lolos QC,False
+0.5,ulos004_img01,cacat,0.4557,Tidak Lolos QC,False
+0.5,ulos009_img01,cacat,0.0,Lolos QC,True
+0.5,ulos043_img01,cacat,0.2121,Tidak Lolos QC,True
+0.5,ulos049_img01,cacat,0.5111,Tidak Lolos QC,True
+0.5,ulos051_img01,cacat,0.3035,Tidak Lolos QC,True
+0.5,ulos077_img01,cacat,0.0,Lolos QC,True
+0.5,ulos091_img01,cacat,0.0298,Tidak Lolos QC,True
+0.5,ulos096_img01,cacat,0.1857,Tidak Lolos QC,True
+0.5,ulos097_img01,cacat,0.0267,Tidak Lolos QC,True
+0.5,ulos104_img01,cacat,0.0208,Tidak Lolos QC,True
+0.5,ulos143_img01,cacat,0.0,Lolos QC,True
+0.5,ulos149_img02,cacat,0.0,Lolos QC,False
+0.25,20261003_105254,cacat,0.0,Lolos QC,True
+0.25,20261003_105340,normal,0.0,Lolos QC,False
+0.25,20261003_105430,cacat,0.0,Lolos QC,False
+0.25,20261106_145841,cacat,0.0,Lolos QC,False
+0.25,20261106_145842,cacat,0.0169,Tidak Lolos QC,False
+0.25,20261106_150555,cacat,0.2364,Tidak Lolos QC,False
+0.25,20261106_150556,cacat,0.0502,Tidak Lolos QC,False
+0.25,20261106_150600,cacat,0.0433,Tidak Lolos QC,False
+0.25,20261106_150705,cacat,0.0192,Tidak Lolos QC,False
+0.25,20261106_153228,cacat,0.0,Lolos QC,False
+0.25,20261106_153245,cacat,0.0,Lolos QC,False
+0.25,20261127_150406,cacat,0.1149,Tidak Lolos QC,False
+0.25,20261127_150501,cacat,0.8329,Tidak Lolos QC,False
+0.25,20261127_150626,cacat,0.064,Tidak Lolos QC,False
+0.25,20261127_150633,cacat,0.6157,Tidak Lolos QC,False
+0.25,20261127_150651,cacat,0.3654,Tidak Lolos QC,False
+0.25,20261127_150954,cacat,0.0,Lolos QC,False
+0.25,20261127_151027,cacat,0.0,Lolos QC,False
+0.25,BM-Mesin-156-,normal,0.0,Lolos QC,True
+0.25,BM-Mesin-223-,normal,0.0,Lolos QC,True
+0.25,BM-Mesin-250-,normal,0.0,Lolos QC,True
+0.25,BM-Mesin-305-,normal,0.0,Lolos QC,True
+0.25,BM-Mesin-41-,normal,0.0,Lolos QC,True
+0.25,BM-Mesin-65-,normal,0.0256,Tidak Lolos QC,True
+0.25,mangiring-44-v,normal,0.0,Lolos QC,True
+0.25,Ragi-Hotang-2-,normal,0.0,Lolos QC,True
+0.25,Ragi-Hotang-8-,normal,0.0,Lolos QC,True
+0.25,RHo-Tenun-188-,cacat,0.0376,Tidak Lolos QC,True
+0.25,Sa-Tenun-108-,normal,0.0511,Tidak Lolos QC,True
+0.25,Sa-Tenun-125-,normal,0.0,Lolos QC,True
+0.25,Sa-Tenun-180-,normal,0.015,Tidak Lolos QC,True
+0.25,Sa-Tenun-231-,normal,0.0,Lolos QC,True
+0.25,Sa-Tenun-282-,normal,0.0,Lolos QC,True
+0.25,Sa-Tenun-60-,normal,0.0917,Tidak Lolos QC,True
+0.25,Sa-Tenun-89-,normal,0.0586,Tidak Lolos QC,True
+0.25,sadum-36-,normal,0.019,Tidak Lolos QC,True
+0.25,Sadum-Angkola-2-,normal,0.0,Lolos QC,True
+0.25,Si-Tenun-11-,cacat,0.0,Lolos QC,True
+0.25,Si-Tenun-184-,normal,0.0,Lolos QC,True
+0.25,Sibolang-8-,normal,0.0,Lolos QC,True
+0.25,ulos003_img01,cacat,0.0,Lolos QC,False
+0.25,ulos004_img01,cacat,0.6661,Tidak Lolos QC,False
+0.25,ulos009_img01,cacat,0.0,Lolos QC,True
+0.25,ulos043_img01,cacat,0.0125,Tidak Lolos QC,True
+0.25,ulos049_img01,cacat,0.3447,Tidak Lolos QC,True
+0.25,ulos051_img01,cacat,0.6872,Tidak Lolos QC,True
+0.25,ulos077_img01,cacat,0.0,Lolos QC,True
+0.25,ulos091_img01,cacat,0.0141,Tidak Lolos QC,True
+0.25,ulos096_img01,cacat,0.0187,Tidak Lolos QC,True
+0.25,ulos097_img01,cacat,0.0,Lolos QC,True
+0.25,ulos104_img01,cacat,0.0,Lolos QC,True
+0.25,ulos143_img01,cacat,0.0138,Tidak Lolos QC,True
+0.25,ulos149_img02,cacat,0.3797,Tidak Lolos QC,False

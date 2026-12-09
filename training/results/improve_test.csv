@@ -1,0 +1,5 @@
+cara,ambang,J_validasi_bersih,uji_semua_cacat,uji_semua_normal_ditolak,uji_semua_akurasi,uji_semua_J,uji_bersih_cacat,uji_bersih_normal_ditolak,uji_bersih_akurasi,uji_bersih_J
+"Acuan: Eksp. 2, imgsz 1280",0.01,0.632,26/32,4/21,0.8113,0.622,10/13,4/20,0.7879,0.569
+Eksp. 2 + TTA,0.05,0.483,18/32,2/21,0.6981,0.467,7/13,2/20,0.7576,0.438
+"Eksp. 2, imgsz 1600",0.02,0.342,21/32,3/21,0.7358,0.513,8/13,3/20,0.7576,0.465
+Gabungan Eksp. 1 dan 2,0.01 / Eksp.1 0.15,0.592,29/32,4/21,0.8679,0.716,11/13,4/20,0.8182,0.646

@@ -1,0 +1,927 @@
+split,foto,kelas,lebar_px,tinggi_px,luas_relatif_%
+train,20260919_101014,motif tidak simetris,78,153,0.728
+train,20260919_101018,motif tidak simetris,86,159,0.835
+train,20260919_101020,motif tidak simetris,96,177,1.037
+train,20261003_104954,lidi lepas,16,388,0.379
+train,20261003_104954,lidi lepas,20,348,0.414
+train,20261003_104954,lidi lepas,28,368,0.617
+train,20261003_105200,lidi lepas,30,189,0.346
+train,20261003_105425,motif tidak simetris,105,60,0.385
+train,20261003_105425,motif tidak simetris,88,72,0.386
+train,20261003_105441,lidi lepas,38,254,0.58
+train,20261003_105441,lidi lepas,26,347,0.54
+train,20261003_105441,lidi lepas,42,340,0.883
+train,20261003_105519,motif tidak simetris,38,110,0.256
+train,20261003_105522,motif tidak simetris,103,96,0.6
+train,20261003_105526,motif tidak simetris,100,141,0.856
+train,20261003_110551,lidi lepas,38,132,0.31
+train,20261003_110551,lidi lepas,19,49,0.057
+train,20261003_110552,lidi lepas,42,117,0.303
+train,20261003_110556,lidi lepas,36,190,0.419
+train,20261003_110557,lidi lepas,20,174,0.218
+train,20261106_144600,lidi lepas,196,122,1.457
+train,20261106_144600,lidi lepas,135,94,0.77
+train,20261106_144600,lidi lepas,190,131,1.523
+train,20261106_144603,lidi lepas,96,137,0.807
+train,20261106_144603,lidi lepas,138,167,1.412
+train,20261106_144603,lidi lepas,222,128,1.731
+train,20261106_144607,lidi lepas,156,124,1.182
+train,20261106_144607,lidi lepas,98,98,0.586
+train,20261106_144607,lidi lepas,351,90,1.928
+train,20261106_144610,lidi lepas,216,124,1.631
+train,20261106_144610,lidi lepas,116,100,0.712
+train,20261106_144610,lidi lepas,120,117,0.861
+train,20261106_144614,lidi lepas,148,108,0.968
+train,20261106_144614,lidi lepas,116,78,0.552
+train,20261106_144614,lidi lepas,82,86,0.43
+train,20261106_144616,lidi lepas,80,118,0.575
+train,20261106_144616,lidi lepas,174,106,1.129
+train,20261106_144616,lidi lepas,133,103,0.836
+train,20261106_145836,lidi lepas,147,54,0.48
+train,20261106_145836,lidi lepas,99,51,0.308
+train,20261106_145838,lidi lepas,122,76,0.56
+train,20261106_145838,lidi lepas,102,48,0.3
+train,20261106_145846,lidi lepas,232,116,1.643
+train,20261106_145846,lidi lepas,98,47,0.281
+train,20261106_145848,lidi lepas,150,58,0.534
+train,20261106_145848,lidi lepas,214,27,0.353
+train,20261106_145848,lidi lepas,95,63,0.365
+train,20261106_145959,lidi lepas,508,16,0.481
+train,20261106_145959,lidi lepas,264,32,0.517
+train,20261106_145959,lidi lepas,272,21,0.349
+train,20261106_150003,lidi lepas,818,14,0.699
+train,20261106_150003,lidi lepas,431,14,0.368
+train,20261106_150009,lidi lepas,394,68,1.633
+train,20261106_150009,lidi lepas,202,58,0.709
+train,20261106_150009,lidi lepas,227,41,0.568
+train,20261106_150009,lidi lepas,384,86,2.007
+train,20261106_150014,lidi lepas,414,48,1.199
+train,20261106_150014,lidi lepas,410,57,1.425
+train,20261106_150014,lidi lepas,322,40,0.787
+train,20261106_150016,lidi lepas,172,36,0.373
+train,20261106_150016,lidi lepas,248,32,0.478
+train,20261106_150016,lidi lepas,152,37,0.342
+train,20261106_150016,lidi lepas,190,38,0.448
+train,20261106_150016,lidi lepas,186,32,0.368
+train,20261106_150016,lidi lepas,160,26,0.248
+train,20261106_150016,lidi lepas,123,28,0.21
+train,20261106_150134,lidi lepas,285,37,0.644
+train,20261106_150134,lidi lepas,92,37,0.207
+train,20261106_150134,lidi lepas,224,24,0.334
+train,20261106_150134,lidi lepas,280,41,0.699
+train,20261106_150134,lidi lepas,267,40,0.652
+train,20261106_150134,lidi lepas,159,18,0.175
+train,20261106_150134,lidi lepas,305,38,0.717
+train,20261106_150134,lidi lepas,68,54,0.226
+train,20261106_150134,lidi lepas,152,30,0.279
+train,20261106_150135,lidi lepas,108,26,0.174
+train,20261106_150135,lidi lepas,278,14,0.246
+train,20261106_150135,lidi lepas,278,21,0.356
+train,20261106_150135,lidi lepas,348,20,0.415
+train,20261106_150135,lidi lepas,282,38,0.664
+train,20261106_150135,lidi lepas,220,23,0.308
+train,20261106_150135,lidi lepas,201,32,0.393
+train,20261106_150135,lidi lepas,238,40,0.58
+train,20261106_150135,lidi lepas,257,28,0.439
+train,20261106_150135,lidi lepas,178,61,0.663
+train,20261106_150135,lidi lepas,176,66,0.709
+train,20261106_150135,lidi lepas,183,56,0.625
+train,20261106_150138,lidi lepas,112,44,0.299
+train,20261106_150138,lidi lepas,192,44,0.508
+train,20261106_150138,lidi lepas,270,27,0.444
+train,20261106_150138,lidi lepas,104,33,0.209
+train,20261106_150138,lidi lepas,227,21,0.291
+train,20261106_150138,lidi lepas,160,46,0.443
+train,20261106_150138,lidi lepas,185,18,0.203
+train,20261106_150138,lidi lepas,209,26,0.332
+train,20261106_150138,lidi lepas,218,10,0.14
+train,20261106_150138,lidi lepas,254,50,0.766
+train,20261106_150138,lidi lepas,232,20,0.276
+train,20261106_150138,lidi lepas,100,20,0.118
+train,20261106_150139,lidi lepas,248,56,0.857
+train,20261106_150139,lidi lepas,252,49,0.755
+train,20261106_150139,lidi lepas,227,60,0.838
+train,20261106_150139,lidi lepas,110,26,0.172
+train,20261106_150139,lidi lepas,283,40,0.691
+train,20261106_150139,lidi lepas,276,24,0.397
+train,20261106_150139,lidi lepas,320,29,0.567
+train,20261106_150139,lidi lepas,208,21,0.266
+train,20261106_150139,lidi lepas,260,49,0.776
+train,20261106_150139,lidi lepas,84,50,0.26
+train,20261106_150147,lidi lepas,260,61,0.966
+train,20261106_150147,lidi lepas,350,82,1.762
+train,20261106_150147,lidi lepas,361,61,1.344
+train,20261106_150147,lidi lepas,238,36,0.531
+train,20261106_150147,lidi lepas,140,44,0.37
+train,20261106_150147,lidi lepas,356,38,0.826
+train,20261106_150147,lidi lepas,202,38,0.476
+train,20261106_150147,lidi lepas,154,36,0.334
+train,20261106_150147,lidi lepas,159,26,0.257
+train,20261106_150147,lidi lepas,232,40,0.558
+train,20261106_150147,lidi lepas,353,38,0.829
+train,20261106_150147,lidi lepas,248,36,0.537
+train,20261106_150147,lidi lepas,190,26,0.307
+train,20261106_150151,lidi lepas,317,36,0.687
+train,20261106_150151,lidi lepas,238,29,0.421
+train,20261106_150151,lidi lepas,222,16,0.224
+train,20261106_150151,lidi lepas,110,36,0.246
+train,20261106_150151,lidi lepas,228,46,0.642
+train,20261106_150151,lidi lepas,168,39,0.4
+train,20261106_150151,lidi lepas,204,39,0.484
+train,20261106_150151,lidi lepas,228,34,0.479
+train,20261106_150151,lidi lepas,210,39,0.5
+train,20261106_150151,lidi lepas,248,34,0.521
+train,20261106_150151,lidi lepas,195,22,0.268
+train,20261106_150151,lidi lepas,178,36,0.385
+train,20261106_150337,lidi lepas,201,26,0.319
+train,20261106_150337,lidi lepas,240,30,0.431
+train,20261106_150337,lidi lepas,279,32,0.545
+train,20261106_150337,lidi lepas,277,32,0.541
+train,20261106_150337,lidi lepas,201,32,0.393
+train,20261106_150338,lidi lepas,171,70,0.736
+train,20261106_150338,lidi lepas,342,50,1.053
+train,20261106_150338,lidi lepas,502,72,2.221
+train,20261106_150338,lidi lepas,216,63,0.831
+train,20261106_150338,lidi lepas,142,60,0.518
+train,20261106_150338,lidi lepas,168,83,0.851
+train,20261106_150341,lidi lepas,68,40,0.167
+train,20261106_150341,lidi lepas,94,36,0.208
+train,20261106_150341,lidi lepas,248,73,1.105
+train,20261106_150341,lidi lepas,300,57,1.045
+train,20261106_150341,lidi lepas,300,43,0.789
+train,20261106_150341,lidi lepas,1,6,0.0
+train,20261106_150341,lidi lepas,165,29,0.292
+train,20261106_150341,lidi lepas,244,48,0.707
+train,20261106_150343,lidi lepas,209,34,0.44
+train,20261106_150343,lidi lepas,202,30,0.365
+train,20261106_150343,lidi lepas,145,26,0.235
+train,20261106_150343,lidi lepas,158,29,0.281
+train,20261106_150343,lidi lepas,136,40,0.336
+train,20261106_150343,lidi lepas,143,36,0.314
+train,20261106_150343,lidi lepas,198,42,0.508
+train,20261106_150343,lidi lepas,68,29,0.12
+train,20261106_150343,lidi lepas,42,26,0.067
+train,20261106_150346,lidi lepas,315,69,1.327
+train,20261106_150346,lidi lepas,300,54,0.987
+train,20261106_150346,lidi lepas,446,64,1.727
+train,20261106_150346,lidi lepas,160,52,0.503
+train,20261106_150346,lidi lepas,72,46,0.204
+train,20261106_150346,lidi lepas,79,48,0.234
+train,20261106_150346,lidi lepas,42,43,0.11
+train,20261106_150347,lidi lepas,308,60,1.137
+train,20261106_150347,lidi lepas,110,27,0.18
+train,20261106_150347,lidi lepas,64,28,0.109
+train,20261106_150347,lidi lepas,312,42,0.801
+train,20261106_150553,lidi lepas,299,38,0.703
+train,20261106_150553,lidi lepas,370,36,0.824
+train,20261106_150559,lidi lepas,242,36,0.532
+train,20261106_150559,lidi lepas,342,48,1.002
+train,20261106_150601,lidi lepas,302,20,0.378
+train,20261106_150601,lidi lepas,663,33,1.335
+train,20261106_150601,lidi lepas,141,30,0.254
+train,20261106_150604,lidi lepas,238,38,0.553
+train,20261106_150604,lidi lepas,186,24,0.272
+train,20261106_150604,lidi lepas,204,25,0.312
+train,20261106_150604,lidi lepas,238,34,0.495
+train,20261106_150606,lidi lepas,203,30,0.372
+train,20261106_150606,lidi lepas,172,26,0.268
+train,20261106_150606,lidi lepas,176,22,0.242
+train,20261106_150606,lidi lepas,203,30,0.372
+train,20261106_150701,warna tidak konsisten,160,80,0.779
+train,20261106_150701,warna tidak konsisten,163,198,1.965
+train,20261106_150701,warna tidak konsisten,200,130,1.589
+train,20261106_150701,warna tidak konsisten,175,52,0.555
+train,20261106_150703,warna tidak konsisten,172,157,1.648
+train,20261106_150703,warna tidak konsisten,138,46,0.382
+train,20261106_150703,warna tidak konsisten,148,60,0.539
+train,20261106_150703,warna tidak konsisten,154,182,1.706
+train,20261106_150707,warna tidak konsisten,180,143,1.567
+train,20261106_150707,warna tidak konsisten,141,49,0.422
+train,20261106_150707,warna tidak konsisten,136,58,0.481
+train,20261106_150707,warna tidak konsisten,144,154,1.354
+train,20261106_150807,lidi lepas,384,30,0.715
+train,20261106_150811,lidi lepas,322,42,0.837
+train,20261106_150811,lidi lepas,95,32,0.186
+train,20261106_150811,lidi lepas,234,53,0.757
+train,20261106_150811,lidi lepas,226,58,0.802
+train,20261106_150811,lidi lepas,248,42,0.643
+train,20261106_150811,lidi lepas,280,45,0.768
+train,20261106_150812,lidi lepas,307,35,0.656
+train,20261106_150813,lidi lepas,353,64,1.368
+train,20261106_150813,lidi lepas,198,20,0.242
+train,20261106_150813,lidi lepas,134,41,0.334
+train,20261106_150816,lidi lepas,525,116,3.717
+train,20261106_150816,lidi lepas,488,72,2.127
+train,20261106_150816,lidi lepas,332,69,1.396
+train,20261106_150816,lidi lepas,256,54,0.853
+train,20261106_150956,lidi lepas,568,21,0.729
+train,20261106_150958,lidi lepas,584,66,2.372
+train,20261106_151003,lidi lepas,406,92,2.277
+train,20261106_153016,lidi lepas,266,48,0.787
+train,20261106_153016,lidi lepas,262,46,0.736
+train,20261106_153017,lidi lepas,106,42,0.267
+train,20261106_153017,lidi lepas,262,56,0.904
+train,20261106_153019,lidi lepas,156,35,0.332
+train,20261106_153019,lidi lepas,256,60,0.93
+train,20261106_153022,lidi lepas,103,50,0.311
+train,20261106_153022,lidi lepas,130,46,0.365
+train,20261106_153022,lidi lepas,198,50,0.61
+train,20261106_153023,lidi lepas,315,56,1.077
+train,20261106_153023,lidi lepas,227,42,0.589
+train,20261106_153023,lidi lepas,106,32,0.205
+train,20261106_153027,lidi lepas,140,82,0.703
+train,20261106_153027,lidi lepas,120,36,0.263
+train,20261106_153027,lidi lepas,172,37,0.387
+train,20261106_153236,lidi lepas,46,204,0.58
+train,20261106_153239,motif tidak simetris,147,93,0.834
+train,20261106_153240,lidi lepas,192,26,0.311
+train,20261106_153242,lidi lepas,82,10,0.047
+train,20261106_153242,lidi lepas,86,8,0.044
+train,20261106_153243,lidi lepas,87,12,0.066
+train,20261106_153243,lidi lepas,82,14,0.068
+train,20261127_150338,warna tidak konsisten,346,376,7.952
+train,20261127_150338,warna tidak konsisten,462,174,4.887
+train,20261127_150350,warna tidak konsisten,390,103,2.449
+train,20261127_150350,warna tidak konsisten,398,118,2.882
+train,20261127_150350,warna tidak konsisten,456,120,3.322
+train,20261127_150350,warna tidak konsisten,499,137,4.173
+train,20261127_150350,warna tidak konsisten,461,100,2.8
+train,20261127_150350,warna tidak konsisten,460,98,2.754
+train,20261127_150352,warna tidak konsisten,488,146,4.359
+train,20261127_150352,warna tidak konsisten,502,108,3.29
+train,20261127_150352,warna tidak konsisten,372,103,2.342
+train,20261127_150353,warna tidak konsisten,382,148,3.467
+train,20261127_150353,warna tidak konsisten,358,183,3.999
+train,20261127_150353,warna tidak konsisten,394,138,3.323
+train,20261127_150405,warna tidak konsisten,418,198,5.064
+train,20261127_150405,warna tidak konsisten,466,149,4.238
+train,20261127_150405,warna tidak konsisten,336,163,3.338
+train,20261127_150405,warna tidak konsisten,410,123,3.082
+train,20261127_150405,warna tidak konsisten,365,135,3.008
+train,20261127_150405,warna tidak konsisten,435,184,4.899
+train,20261127_150409,warna tidak konsisten,390,168,4.006
+train,20261127_150409,warna tidak konsisten,430,160,4.191
+train,20261127_150409,warna tidak konsisten,378,142,3.292
+train,20261127_150409,warna tidak konsisten,433,192,5.074
+train,20261127_150412,warna tidak konsisten,490,174,5.189
+train,20261127_150412,warna tidak konsisten,418,174,4.421
+train,20261127_150412,warna tidak konsisten,422,156,4.023
+train,20261127_150412,warna tidak konsisten,298,180,3.274
+train,20261127_150502,warna tidak konsisten,173,103,1.088
+train,20261127_150505,warna tidak konsisten,178,94,1.016
+train,20261127_150507,warna tidak konsisten,166,107,1.087
+train,20261127_150509,warna tidak konsisten,184,98,1.098
+train,20261127_150512,warna tidak konsisten,153,99,0.924
+train,20261127_150515,warna tidak konsisten,117,89,0.636
+train,20261127_150517,warna tidak konsisten,141,92,0.787
+train,20261127_150628,warna tidak konsisten,106,84,0.538
+train,20261127_150628,warna tidak konsisten,131,107,0.856
+train,20261127_150629,warna tidak konsisten,97,70,0.417
+train,20261127_150629,warna tidak konsisten,136,108,0.892
+train,20261127_150631,warna tidak konsisten,90,64,0.354
+train,20261127_150634,warna tidak konsisten,102,65,0.403
+train,20261127_150634,warna tidak konsisten,94,72,0.412
+train,20261127_150637,warna tidak konsisten,101,86,0.53
+train,20261127_150637,warna tidak konsisten,158,90,0.866
+train,20261127_150638,warna tidak konsisten,160,112,1.092
+train,20261127_150638,warna tidak konsisten,146,78,0.688
+train,20261127_150640,warna tidak konsisten,149,84,0.768
+train,20261127_150640,warna tidak konsisten,121,102,0.753
+train,20261127_150642,warna tidak konsisten,140,98,0.836
+train,20261127_150642,warna tidak konsisten,128,100,0.784
+train,20261127_150650,warna tidak konsisten,100,66,0.408
+train,20261127_150650,warna tidak konsisten,88,73,0.392
+train,20261127_150654,warna tidak konsisten,124,104,0.791
+train,20261127_150654,warna tidak konsisten,134,84,0.694
+train,20261127_150655,warna tidak konsisten,148,94,0.847
+train,20261127_150655,warna tidak konsisten,122,96,0.715
+train,20261127_150657,warna tidak konsisten,149,112,1.019
+train,20261127_150657,warna tidak konsisten,114,72,0.5
+train,20261127_150822,lidi lepas,32,105,0.208
+train,20261127_150822,lidi lepas,35,107,0.229
+train,20261127_150822,lidi lepas,34,114,0.237
+train,20261127_150946,lidi lepas,340,35,0.725
+train,20261127_150948,lidi lepas,344,18,0.389
+train,20261127_150950,lidi lepas,262,30,0.472
+train,20261127_150952,lidi lepas,384,18,0.41
+train,20261127_151021,lidi lepas,394,27,0.648
+train,20261127_151021,lidi lepas,380,24,0.568
+train,20261127_151021,lidi lepas,262,16,0.263
+train,20261127_151021,lidi lepas,268,18,0.294
+train,20261127_151023,lidi lepas,170,18,0.181
+train,20261127_151023,lidi lepas,170,12,0.125
+train,20261127_151028,lidi lepas,320,40,0.791
+train,20261127_151028,lidi lepas,302,34,0.626
+train,20261127_151033,lidi lepas,251,32,0.483
+train,20261127_151033,lidi lepas,244,16,0.23
+train,20261127_151035,lidi lepas,157,22,0.211
+train,20261127_151035,lidi lepas,166,24,0.237
+train,20261127_151037,lidi lepas,297,22,0.408
+train,20261127_151037,lidi lepas,370,18,0.406
+train,20261127_151037,lidi lepas,318,26,0.514
+train,20261127_151037,lidi lepas,355,24,0.509
+train,20261127_151107,lidi lepas,215,34,0.453
+train,20261127_151107,lidi lepas,262,30,0.487
+train,20261127_151107,lidi lepas,250,14,0.222
+train,20261127_151107,lidi lepas,214,16,0.216
+train,20261127_151107,lidi lepas,217,23,0.305
+train,20261127_151110,lidi lepas,307,30,0.562
+train,20261127_151110,lidi lepas,206,32,0.396
+train,20261127_151110,lidi lepas,184,29,0.326
+train,20261127_151110,lidi lepas,245,23,0.344
+train,20261127_151110,lidi lepas,140,24,0.206
+train,20261127_151111,lidi lepas,49,32,0.096
+train,20261127_151111,lidi lepas,252,26,0.392
+train,20261127_151111,lidi lepas,262,26,0.415
+train,20261127_151111,lidi lepas,310,17,0.322
+train,20261127_151111,lidi lepas,226,14,0.194
+train,20261127_151111,lidi lepas,121,18,0.137
+train,20261127_151114,lidi lepas,120,32,0.239
+train,20261127_151114,lidi lepas,42,52,0.133
+train,20261127_151114,lidi lepas,280,46,0.788
+train,20261127_151114,lidi lepas,270,38,0.625
+train,20261127_151114,lidi lepas,292,22,0.383
+train,20261127_151114,lidi lepas,228,26,0.37
+train,20261127_151114,lidi lepas,111,26,0.176
+train,20261127_153122,warna tidak konsisten,278,46,0.788
+train,20261127_153122,warna tidak konsisten,304,48,0.88
+train,20261127_153122,warna tidak konsisten,216,36,0.482
+train,20261127_153122,warna tidak konsisten,238,62,0.891
+train,20261127_153122,warna tidak konsisten,254,46,0.707
+train,20261127_153122,warna tidak konsisten,216,43,0.568
+train,20261127_153122,warna tidak konsisten,228,42,0.593
+train,20261127_153122,warna tidak konsisten,274,45,0.753
+train,20261127_153201,warna tidak konsisten,28,89,0.155
+train,20261127_153203,warna tidak konsisten,50,142,0.439
+train,20261127_153204,warna tidak konsisten,47,92,0.265
+train,20261127_153209,warna tidak konsisten,36,72,0.16
+train,20261127_153226,warna tidak konsisten,116,90,0.641
+train,20261127_153226,warna tidak konsisten,157,154,1.48
+train,20261127_153226,warna tidak konsisten,151,56,0.521
+train,20261127_153226,warna tidak konsisten,121,51,0.377
+train,20261127_153228,warna tidak konsisten,82,71,0.358
+train,20261127_153228,warna tidak konsisten,246,99,1.483
+train,20261127_153228,warna tidak konsisten,204,56,0.699
+train,20261127_153228,warna tidak konsisten,167,85,0.866
+train,20261127_153230,warna tidak konsisten,102,66,0.416
+train,20261127_153230,warna tidak konsisten,104,163,1.03
+train,20261127_153230,warna tidak konsisten,148,64,0.585
+train,20261127_153230,warna tidak konsisten,144,84,0.734
+train,20261127_153231,warna tidak konsisten,100,79,0.482
+train,20261127_153231,warna tidak konsisten,180,82,0.898
+train,20261127_153231,warna tidak konsisten,210,149,1.914
+train,20261127_153231,warna tidak konsisten,197,79,0.95
+train,20261127_153232,warna tidak konsisten,118,71,0.511
+train,20261127_153232,warna tidak konsisten,133,66,0.536
+train,20261127_153232,warna tidak konsisten,105,158,1.013
+train,20261127_153232,warna tidak konsisten,131,50,0.404
+train,20261127_153233,warna tidak konsisten,167,93,0.948
+train,20261127_153233,warna tidak konsisten,215,107,1.404
+train,20261127_153233,warna tidak konsisten,132,74,0.598
+train,20261127_153233,warna tidak konsisten,116,72,0.508
+train,20261127_153243,warna tidak konsisten,116,68,0.476
+train,20261127_153243,warna tidak konsisten,216,128,1.688
+train,20261127_153243,warna tidak konsisten,167,119,1.213
+train,RHo-Tenun-134-,warna tidak konsisten,88,108,0.58
+train,RHo-Tenun-140-,warna tidak konsisten,90,106,0.58
+train,RHo-Tenun-149-,warna tidak konsisten,68,59,0.245
+train,RHo-Tenun-153-,warna tidak konsisten,107,120,0.784
+train,RHo-Tenun-197-,warna tidak konsisten,76,95,0.441
+train,RHo-Tenun-198-,warna tidak konsisten,75,68,0.309
+train,RHo-Tenun-203-,warna tidak konsisten,86,103,0.541
+train,Si-Tenun-21-,warna tidak konsisten,280,148,2.538
+train,Si-Tenun-23-,warna tidak konsisten,240,114,1.663
+train,Si-Tenun-32-,warna tidak konsisten,302,131,2.411
+train,Si-Tenun-62-,warna tidak konsisten,245,110,1.637
+train,Si-Tenun-73-,warna tidak konsisten,256,131,2.043
+train,ulos001_img01,motif tidak simetris,192,60,0.695
+train,ulos003_img02,lidi lepas,1078,40,2.6
+train,ulos003_img02,lidi lepas,318,38,0.747
+train,ulos004_img02,motif tidak simetris,162,482,4.786
+train,ulos005_img01,motif tidak simetris,74,155,0.695
+train,ulos005_img01,motif tidak simetris,96,240,1.411
+train,ulos005_img01,motif tidak simetris,108,180,1.19
+train,ulos005_img01,motif tidak simetris,100,225,1.38
+train,ulos006_img01,motif tidak simetris,1023,93,5.807
+train,ulos006_img01,motif tidak simetris,50,73,0.223
+train,ulos006_img01,motif tidak simetris,30,61,0.112
+train,ulos006_img01,motif tidak simetris,58,23,0.081
+train,ulos006_img01,motif tidak simetris,38,80,0.186
+train,ulos007_img01,motif tidak simetris,160,72,0.705
+train,ulos007_img01,motif tidak simetris,87,72,0.382
+train,ulos010_img01,motif tidak simetris,89,76,0.413
+train,ulos010_img01,motif tidak simetris,84,66,0.336
+train,ulos010_img01,motif tidak simetris,94,60,0.341
+train,ulos010_img01,motif tidak simetris,84,76,0.392
+train,ulos010_img01,motif tidak simetris,110,64,0.432
+train,ulos011_img01,motif tidak simetris,1262,91,7.012
+train,ulos011_img01,motif tidak simetris,46,99,0.281
+train,ulos011_img01,motif tidak simetris,62,48,0.183
+train,ulos011_img01,motif tidak simetris,73,28,0.125
+train,ulos012_img01,motif tidak simetris,80,64,0.315
+train,ulos012_img01,motif tidak simetris,332,44,0.892
+train,ulos012_img01,motif tidak simetris,78,47,0.225
+train,ulos012_img01,motif tidak simetris,50,42,0.128
+train,ulos012_img01,motif tidak simetris,70,44,0.187
+train,ulos013_img01,motif tidak simetris,183,148,1.659
+train,ulos013_img01,motif tidak simetris,1280,72,5.625
+train,ulos015_img01,motif tidak simetris,962,124,7.255
+train,ulos015_img01,motif tidak simetris,58,68,0.237
+train,ulos015_img01,motif tidak simetris,40,63,0.156
+train,ulos015_img01,motif tidak simetris,38,62,0.142
+train,ulos015_img01,motif tidak simetris,114,74,0.517
+train,ulos015_img01,motif tidak simetris,824,112,5.661
+train,ulos016_img01,motif tidak simetris,59,98,0.353
+train,ulos016_img01,motif tidak simetris,90,70,0.387
+train,ulos016_img01,motif tidak simetris,708,70,3.023
+train,ulos018_img01,motif tidak simetris,1228,165,12.372
+train,ulos018_img01,motif tidak simetris,652,116,4.64
+train,ulos018_img01,motif tidak simetris,856,145,7.571
+train,ulos019_img01,motif tidak simetris,274,86,1.436
+train,ulos020_img01,motif tidak simetris,46,36,0.1
+train,ulos020_img01,motif tidak simetris,66,24,0.099
+train,ulos020_img01,motif tidak simetris,68,22,0.093
+train,ulos020_img01,motif tidak simetris,120,80,0.582
+train,ulos020_img01,motif tidak simetris,76,104,0.48
+train,ulos020_img01,motif tidak simetris,86,84,0.443
+train,ulos023_img01,motif tidak simetris,140,67,0.57
+train,ulos023_img01,motif tidak simetris,128,90,0.7
+train,ulos023_img01,motif tidak simetris,145,103,0.912
+train,ulos023_img01,motif tidak simetris,42,33,0.084
+train,ulos023_img01,motif tidak simetris,258,130,2.043
+train,ulos024_img01,motif tidak simetris,628,60,2.282
+train,ulos025_img01,motif tidak simetris,1148,90,6.344
+train,ulos026_img01,motif tidak simetris,663,104,4.208
+train,ulos026_img01,motif tidak simetris,689,63,2.649
+train,ulos026_img01,motif tidak simetris,700,177,7.562
+train,ulos026_img01,motif tidak simetris,146,191,1.702
+train,ulos028_img01,motif tidak simetris,1085,102,6.722
+train,ulos028_img01,motif tidak simetris,1064,64,4.154
+train,ulos030_img01,motif tidak simetris,1054,114,7.337
+train,ulos030_img01,motif tidak simetris,639,75,2.925
+train,ulos030_img01,motif tidak simetris,596,81,2.944
+train,ulos030_img01,motif tidak simetris,556,84,2.868
+train,ulos031_img01,motif tidak simetris,1203,154,11.271
+train,ulos031_img01,motif tidak simetris,679,45,1.865
+train,ulos031_img01,motif tidak simetris,608,60,2.225
+train,ulos032_img01,motif tidak simetris,700,158,6.734
+train,ulos033_img01,motif tidak simetris,712,90,3.914
+train,ulos033_img01,motif tidak simetris,738,117,5.267
+train,ulos033_img01,motif tidak simetris,766,102,4.772
+train,ulos034_img01,motif tidak simetris,748,54,2.465
+train,ulos035_img01,motif tidak simetris,1199,76,5.525
+train,ulos036_img01,motif tidak simetris,73,56,0.247
+train,ulos036_img01,motif tidak simetris,138,43,0.363
+train,ulos036_img01,motif tidak simetris,45,56,0.152
+train,ulos037_img01,motif tidak simetris,53,59,0.191
+train,ulos037_img01,motif tidak simetris,845,59,3.043
+train,ulos037_img01,motif tidak simetris,53,59,0.191
+train,ulos038_img01,motif tidak simetris,105,76,0.49
+train,ulos038_img01,motif tidak simetris,124,66,0.502
+train,ulos038_img01,motif tidak simetris,70,52,0.222
+train,ulos040_img01,motif tidak simetris,946,91,5.257
+train,ulos040_img01,motif tidak simetris,50,40,0.119
+train,ulos040_img01,motif tidak simetris,64,38,0.146
+train,ulos040_img01,motif tidak simetris,66,38,0.15
+train,ulos040_img01,motif tidak simetris,55,38,0.126
+train,ulos040_img01,motif tidak simetris,36,36,0.079
+train,ulos041_img01,motif tidak simetris,69,64,0.27
+train,ulos041_img01,motif tidak simetris,160,42,0.407
+train,ulos041_img01,motif tidak simetris,156,52,0.494
+train,ulos041_img01,motif tidak simetris,725,58,2.589
+train,ulos042_img01,motif tidak simetris,34,33,0.069
+train,ulos042_img01,motif tidak simetris,18,22,0.023
+train,ulos042_img01,motif tidak simetris,18,24,0.027
+train,ulos042_img01,motif tidak simetris,55,58,0.195
+train,ulos042_img01,motif tidak simetris,66,21,0.085
+train,ulos044_img01,motif tidak simetris,42,55,0.141
+train,ulos044_img01,motif tidak simetris,699,33,1.408
+train,ulos044_img01,motif tidak simetris,72,99,0.432
+train,ulos044_img01,motif tidak simetris,40,47,0.116
+train,ulos045_img01,motif tidak simetris,84,59,0.304
+train,ulos046_img01,motif tidak simetris,68,61,0.251
+train,ulos046_img01,motif tidak simetris,43,27,0.071
+train,ulos050_img01,warna tidak konsisten,106,84,0.543
+train,ulos050_img01,motif tidak simetris,98,84,0.499
+train,ulos050_img01,motif tidak simetris,150,54,0.493
+train,ulos050_img01,motif tidak simetris,218,63,0.84
+train,ulos050_img01,motif tidak simetris,148,56,0.508
+train,ulos052_img01,motif tidak simetris,188,72,0.82
+train,ulos052_img01,motif tidak simetris,152,63,0.584
+train,ulos052_img01,warna tidak konsisten,103,89,0.56
+train,ulos052_img01,warna tidak konsisten,129,78,0.61
+train,ulos053_img01,motif tidak simetris,876,64,3.424
+train,ulos053_img01,motif tidak simetris,163,66,0.662
+train,ulos053_img01,motif tidak simetris,826,73,3.678
+train,ulos055_img01,motif tidak simetris,114,72,0.504
+train,ulos055_img01,motif tidak simetris,191,46,0.536
+train,ulos055_img01,motif tidak simetris,185,79,0.892
+train,ulos055_img01,motif tidak simetris,56,76,0.261
+train,ulos055_img01,motif tidak simetris,44,34,0.091
+train,ulos055_img01,motif tidak simetris,74,90,0.404
+train,ulos056_img01,motif tidak simetris,115,74,0.516
+train,ulos056_img01,motif tidak simetris,671,138,5.672
+train,ulos056_img01,motif tidak simetris,771,188,8.87
+train,ulos057_img01,motif tidak simetris,108,36,0.234
+train,ulos057_img01,motif tidak simetris,52,36,0.116
+train,ulos057_img01,motif tidak simetris,754,84,3.843
+train,ulos059_img01,motif tidak simetris,942,241,13.864
+train,ulos060_img01,motif tidak simetris,733,126,5.637
+train,ulos070_img01,motif tidak simetris,134,82,0.668
+train,ulos070_img01,motif tidak simetris,852,149,7.748
+train,ulos072_img01,motif tidak simetris,742,86,3.897
+train,ulos073_img01,motif tidak simetris,946,100,5.803
+train,ulos076_img01,motif tidak simetris,89,83,0.451
+train,ulos078_img01,motif tidak simetris,98,64,0.383
+train,ulos078_img01,motif tidak simetris,948,56,3.24
+train,ulos080_img01,motif tidak simetris,72,122,0.53
+train,ulos080_img01,motif tidak simetris,78,124,0.594
+train,ulos080_img01,motif tidak simetris,108,82,0.546
+train,ulos080_img01,motif tidak simetris,127,77,0.597
+train,ulos080_img01,motif tidak simetris,72,73,0.323
+train,ulos080_img01,motif tidak simetris,126,132,1.015
+train,ulos080_img01,motif tidak simetris,118,126,0.915
+train,ulos080_img01,motif tidak simetris,131,160,1.283
+train,ulos080_img01,motif tidak simetris,175,152,1.618
+train,ulos081_img01,motif tidak simetris,722,56,2.447
+train,ulos083_img02,motif tidak simetris,124,72,0.545
+train,ulos084_img02,lidi lepas,104,150,0.955
+train,ulos085_img01,lidi lepas,54,138,0.455
+train,ulos085_img02,lidi lepas,82,178,0.883
+train,ulos085_img03,lidi lepas,59,120,0.43
+train,ulos086_img02,motif tidak simetris,28,26,0.044
+train,ulos086_img02,motif tidak simetris,34,34,0.073
+train,ulos086_img02,motif tidak simetris,30,24,0.044
+train,ulos086_img02,motif tidak simetris,26,16,0.025
+train,ulos086_img03,motif tidak simetris,18,14,0.014
+train,ulos086_img03,motif tidak simetris,24,16,0.023
+train,ulos086_img03,motif tidak simetris,20,14,0.018
+train,ulos086_img03,motif tidak simetris,17,14,0.015
+train,ulos086_img04,motif tidak simetris,20,13,0.016
+train,ulos086_img04,motif tidak simetris,24,14,0.021
+train,ulos086_img04,motif tidak simetris,20,19,0.023
+train,ulos086_img04,motif tidak simetris,12,15,0.011
+train,ulos087_img01,warna tidak konsisten,198,313,3.792
+train,ulos087_img01,warna tidak konsisten,234,295,4.222
+train,ulos087_img01,warna tidak konsisten,124,155,1.173
+train,ulos088_img01,motif tidak simetris,742,36,1.654
+train,ulos089_img01,warna tidak konsisten,76,39,0.18
+train,ulos092_img01,motif tidak simetris,112,78,0.533
+train,ulos093_img01,motif tidak simetris,165,30,0.307
+train,ulos093_img01,motif tidak simetris,200,35,0.428
+train,ulos093_img01,motif tidak simetris,186,22,0.25
+train,ulos093_img01,motif tidak simetris,110,24,0.161
+train,ulos094_img01,warna tidak konsisten,40,36,0.088
+train,ulos094_img01,warna tidak konsisten,88,68,0.366
+train,ulos094_img01,warna tidak konsisten,92,56,0.316
+train,ulos094_img01,warna tidak konsisten,62,50,0.189
+train,ulos094_img01,warna tidak konsisten,58,56,0.195
+train,ulos094_img01,warna tidak konsisten,110,113,0.759
+train,ulos094_img01,warna tidak konsisten,154,112,1.045
+train,ulos094_img01,warna tidak konsisten,78,98,0.467
+train,ulos094_img01,warna tidak konsisten,191,31,0.361
+train,ulos098_img01,motif tidak simetris,66,66,0.266
+train,ulos100_img01,motif tidak simetris,155,52,0.492
+train,ulos101_img01,warna tidak konsisten,143,224,1.955
+train,ulos101_img01,warna tidak konsisten,132,240,1.937
+train,ulos102_img01,motif tidak simetris,152,26,0.247
+train,ulos102_img01,motif tidak simetris,192,44,0.517
+train,ulos111_img01,motif tidak simetris,42,46,0.117
+train,ulos118_img01,motif tidak simetris,706,92,3.943
+train,ulos121_img01,warna tidak konsisten,797,126,6.105
+train,ulos122_img01,motif tidak simetris,74,16,0.075
+train,ulos122_img01,motif tidak simetris,52,25,0.079
+train,ulos122_img01,motif tidak simetris,78,29,0.137
+train,ulos122_img01,motif tidak simetris,94,28,0.163
+train,ulos123_img01,warna tidak konsisten,162,124,1.23
+train,ulos123_img01,warna tidak konsisten,179,96,1.049
+train,ulos125_img01,motif tidak simetris,46,32,0.089
+train,ulos129_img01,motif tidak simetris,692,42,1.773
+train,ulos131_img01,motif tidak simetris,662,52,2.12
+train,ulos132_img01,motif tidak simetris,130,46,0.365
+train,ulos133_img01,motif tidak simetris,880,70,3.762
+train,ulos135_img01,motif tidak simetris,118,74,0.527
+train,ulos136_img01,motif tidak simetris,787,94,4.515
+train,ulos137_img01,motif tidak simetris,856,36,1.908
+train,ulos138_img01,motif tidak simetris,74,34,0.155
+train,ulos139_img01,motif tidak simetris,32,24,0.048
+train,ulos142_img01,warna tidak konsisten,128,125,0.973
+train,ulos144_img01,motif tidak simetris,70,21,0.089
+train,ulos144_img01,motif tidak simetris,80,18,0.085
+train,ulos145_img01,motif tidak simetris,34,22,0.046
+train,ulos146_img01,warna tidak konsisten,394,106,2.549
+train,ulos146_img01,warna tidak konsisten,396,126,3.033
+train,ulos147_img04,warna tidak konsisten,216,264,3.479
+train,ulos147_img07,warna tidak konsisten,204,298,3.71
+train,ulos149_img04,warna tidak konsisten,269,90,1.478
+train,ulos149_img04,warna tidak konsisten,228,117,1.632
+train,ulos149_img06,warna tidak konsisten,165,131,1.319
+train,ulos149_img06,warna tidak konsisten,157,115,1.102
+train,ulos149_img06,warna tidak konsisten,104,101,0.641
+valid,20261003_105432,lidi lepas,40,283,0.682
+valid,20261003_105435,lidi lepas,20,249,0.312
+valid,20261003_105435,lidi lepas,35,291,0.622
+valid,20261003_105435,lidi lepas,28,189,0.329
+valid,20261003_105435,lidi lepas,34,205,0.419
+valid,20261003_105435,motif tidak simetris,73,20,0.089
+valid,20261003_105438,motif tidak simetris,142,68,0.594
+valid,20261003_105525,motif tidak simetris,132,165,1.334
+valid,20261106_145850,lidi lepas,144,63,0.554
+valid,20261106_145850,lidi lepas,167,22,0.224
+valid,20261106_145850,lidi lepas,98,24,0.146
+valid,20261106_145850,lidi lepas,140,13,0.111
+valid,20261106_145850,lidi lepas,54,13,0.043
+valid,20261106_150006,lidi lepas,380,34,0.79
+valid,20261106_150006,lidi lepas,448,24,0.656
+valid,20261106_150006,lidi lepas,369,20,0.439
+valid,20261106_150006,lidi lepas,278,26,0.433
+valid,20261106_150141,lidi lepas,127,37,0.287
+valid,20261106_150141,lidi lepas,409,78,1.947
+valid,20261106_150141,lidi lepas,436,70,1.861
+valid,20261106_150141,lidi lepas,380,53,1.231
+valid,20261106_150141,lidi lepas,294,96,1.72
+valid,20261106_150141,lidi lepas,214,26,0.34
+valid,20261106_150141,lidi lepas,172,66,0.686
+valid,20261106_150141,lidi lepas,230,47,0.66
+valid,20261106_150149,lidi lepas,264,50,0.804
+valid,20261106_150149,lidi lepas,142,38,0.329
+valid,20261106_150149,lidi lepas,250,39,0.596
+valid,20261106_150149,lidi lepas,200,18,0.22
+valid,20261106_150149,lidi lepas,404,39,0.96
+valid,20261106_150149,lidi lepas,211,62,0.792
+valid,20261106_150149,lidi lepas,320,69,1.346
+valid,20261106_150149,lidi lepas,154,44,0.417
+valid,20261106_150149,lidi lepas,256,34,0.532
+valid,20261106_150149,lidi lepas,122,48,0.36
+valid,20261106_150149,lidi lepas,328,44,0.882
+valid,20261106_150149,lidi lepas,142,38,0.329
+valid,20261106_150149,lidi lepas,127,26,0.202
+valid,20261106_150610,lidi lepas,310,42,0.803
+valid,20261106_150610,lidi lepas,253,57,0.88
+valid,20261106_150610,lidi lepas,238,50,0.725
+valid,20261106_150818,lidi lepas,215,51,0.669
+valid,20261106_150818,lidi lepas,372,62,1.408
+valid,20261106_150818,lidi lepas,138,42,0.354
+valid,20261106_150818,lidi lepas,205,29,0.363
+valid,20261106_150818,lidi lepas,285,28,0.487
+valid,20261106_150818,lidi lepas,353,32,0.689
+valid,20261106_150818,lidi lepas,236,69,0.994
+valid,20261106_150818,lidi lepas,382,72,1.679
+valid,20261106_150821,lidi lepas,330,22,0.443
+valid,20261106_150951,lidi lepas,516,23,0.725
+valid,20261106_150952,lidi lepas,534,156,5.063
+valid,20261106_150954,lidi lepas,538,96,3.133
+valid,20261106_151001,lidi lepas,385,140,3.278
+valid,20261106_153025,lidi lepas,130,42,0.333
+valid,20261106_153025,lidi lepas,140,55,0.47
+valid,20261106_153025,lidi lepas,154,60,0.569
+valid,20261106_153025,lidi lepas,145,55,0.487
+valid,20261106_153227,lidi lepas,186,13,0.147
+valid,20261106_153233,lidi lepas,57,204,0.711
+valid,20261106_153233,lidi lepas,62,183,0.698
+valid,20261106_153234,lidi lepas,48,196,0.574
+valid,20261106_153234,lidi lepas,69,112,0.47
+valid,20261127_150337,warna tidak konsisten,428,163,4.258
+valid,20261127_150337,warna tidak konsisten,476,162,4.721
+valid,20261127_150351,warna tidak konsisten,434,127,3.36
+valid,20261127_150351,warna tidak konsisten,454,156,4.314
+valid,20261127_150351,warna tidak konsisten,464,153,4.338
+valid,20261127_150411,warna tidak konsisten,494,186,5.587
+valid,20261127_150411,warna tidak konsisten,421,168,4.33
+valid,20261127_150411,warna tidak konsisten,350,121,2.589
+valid,20261127_150504,warna tidak konsisten,144,83,0.727
+valid,20261127_150514,warna tidak konsisten,136,90,0.751
+valid,20261127_150819,lidi lepas,29,114,0.201
+valid,20261127_150819,lidi lepas,29,128,0.226
+valid,20261127_150819,lidi lepas,31,125,0.237
+valid,20261127_150820,lidi lepas,26,112,0.18
+valid,20261127_150820,lidi lepas,34,126,0.257
+valid,20261127_150820,lidi lepas,32,106,0.203
+valid,20261127_151038,lidi lepas,160,26,0.259
+valid,20261127_151038,lidi lepas,185,24,0.265
+valid,20261127_151038,lidi lepas,287,19,0.333
+valid,20261127_151038,lidi lepas,228,18,0.251
+valid,20261127_151038,lidi lepas,238,13,0.189
+valid,20261127_151038,lidi lepas,174,20,0.218
+valid,20261127_151038,lidi lepas,190,22,0.249
+valid,20261127_151038,lidi lepas,230,16,0.225
+valid,20261127_151038,lidi lepas,190,12,0.145
+valid,20261127_151109,lidi lepas,51,58,0.182
+valid,20261127_151109,lidi lepas,225,30,0.405
+valid,20261127_151109,lidi lepas,244,31,0.462
+valid,20261127_151109,lidi lepas,252,15,0.23
+valid,20261127_151109,lidi lepas,187,17,0.194
+valid,20261127_151109,lidi lepas,184,20,0.224
+valid,20261127_151113,lidi lepas,112,44,0.302
+valid,20261127_151113,lidi lepas,42,56,0.144
+valid,20261127_151113,lidi lepas,253,38,0.579
+valid,20261127_151113,lidi lepas,296,36,0.649
+valid,20261127_151113,lidi lepas,317,26,0.513
+valid,20261127_151113,lidi lepas,300,28,0.513
+valid,20261127_151116,lidi lepas,150,40,0.372
+valid,20261127_151116,lidi lepas,55,76,0.255
+valid,20261127_151116,lidi lepas,202,44,0.547
+valid,20261127_151116,lidi lepas,222,36,0.482
+valid,20261127_151116,lidi lepas,280,26,0.453
+valid,20261127_151116,lidi lepas,211,22,0.29
+valid,20261127_151116,lidi lepas,179,24,0.262
+valid,20261127_153120,warna tidak konsisten,452,64,1.766
+valid,20261127_153120,warna tidak konsisten,398,62,1.508
+valid,20261127_153120,warna tidak konsisten,310,60,1.145
+valid,20261127_153120,warna tidak konsisten,342,33,0.689
+valid,20261127_153120,warna tidak konsisten,364,30,0.677
+valid,20261127_153120,warna tidak konsisten,440,48,1.276
+valid,20261127_153124,warna tidak konsisten,403,52,1.267
+valid,20261127_153124,warna tidak konsisten,351,42,0.9
+valid,20261127_153124,warna tidak konsisten,402,46,1.116
+valid,20261127_153124,warna tidak konsisten,328,44,0.881
+valid,20261127_153125,warna tidak konsisten,352,38,0.806
+valid,20261127_153125,warna tidak konsisten,362,43,0.951
+valid,20261127_153125,warna tidak konsisten,276,34,0.572
+valid,20261127_153125,warna tidak konsisten,219,41,0.548
+valid,20261127_153125,warna tidak konsisten,238,41,0.594
+valid,20261127_153125,warna tidak konsisten,216,28,0.377
+valid,20261127_153125,warna tidak konsisten,303,31,0.573
+valid,20261127_153125,warna tidak konsisten,284,32,0.554
+valid,20261127_153125,warna tidak konsisten,81,34,0.168
+valid,20261127_153125,warna tidak konsisten,306,28,0.513
+valid,20261127_153126,warna tidak konsisten,313,41,0.783
+valid,20261127_153126,warna tidak konsisten,290,45,0.797
+valid,20261127_153126,warna tidak konsisten,288,52,0.924
+valid,20261127_153126,warna tidak konsisten,180,58,0.635
+valid,20261127_153126,warna tidak konsisten,240,55,0.804
+valid,20261127_153126,warna tidak konsisten,298,54,0.973
+valid,20261127_153126,warna tidak konsisten,298,47,0.855
+valid,20261127_153126,warna tidak konsisten,252,50,0.768
+valid,20261127_153234,warna tidak konsisten,96,63,0.367
+valid,20261127_153234,warna tidak konsisten,154,189,1.782
+valid,20261127_153234,warna tidak konsisten,126,60,0.46
+valid,20261127_153234,warna tidak konsisten,150,47,0.429
+valid,20261127_153235,warna tidak konsisten,120,70,0.511
+valid,20261127_153235,warna tidak konsisten,164,164,1.637
+valid,20261127_153235,warna tidak konsisten,130,60,0.478
+valid,20261127_153235,warna tidak konsisten,114,55,0.383
+valid,RHi-Tenun-97-,lidi lepas,2,2,0.0
+valid,RHo-Tenun-135-,warna tidak konsisten,98,110,0.658
+valid,RHo-Tenun-158-,warna tidak konsisten,104,154,0.979
+valid,RHo-Tenun-178-,warna tidak konsisten,77,92,0.435
+valid,RHo-Tenun-181-,warna tidak konsisten,70,60,0.257
+valid,Si-Tenun-2-,warna tidak konsisten,258,122,1.917
+valid,Si-Tenun-43-,warna tidak konsisten,220,123,1.652
+valid,ulos002_img01,motif tidak simetris,148,75,0.675
+valid,ulos002_img01,motif tidak simetris,142,84,0.732
+valid,ulos008_img01,motif tidak simetris,1153,166,11.682
+valid,ulos008_img01,motif tidak simetris,716,78,3.409
+valid,ulos014_img01,motif tidak simetris,1246,70,5.362
+valid,ulos014_img01,motif tidak simetris,713,34,1.501
+valid,ulos014_img01,motif tidak simetris,646,44,1.755
+valid,ulos014_img01,motif tidak simetris,661,52,2.098
+valid,ulos014_img01,motif tidak simetris,613,48,1.815
+valid,ulos014_img01,motif tidak simetris,598,36,1.295
+valid,ulos014_img01,motif tidak simetris,734,60,2.664
+valid,ulos017_img01,motif tidak simetris,1197,152,11.142
+valid,ulos021_img01,motif tidak simetris,42,38,0.095
+valid,ulos021_img01,motif tidak simetris,42,40,0.103
+valid,ulos021_img01,motif tidak simetris,45,40,0.111
+valid,ulos021_img01,motif tidak simetris,44,49,0.13
+valid,ulos021_img01,motif tidak simetris,50,40,0.119
+valid,ulos021_img01,motif tidak simetris,60,35,0.128
+valid,ulos021_img01,motif tidak simetris,66,35,0.142
+valid,ulos021_img01,motif tidak simetris,48,56,0.166
+valid,ulos021_img01,motif tidak simetris,56,52,0.178
+valid,ulos021_img01,motif tidak simetris,42,53,0.134
+valid,ulos021_img01,motif tidak simetris,64,80,0.317
+valid,ulos022_img01,motif tidak simetris,289,174,3.078
+valid,ulos027_img01,motif tidak simetris,250,63,0.963
+valid,ulos027_img01,motif tidak simetris,72,128,0.566
+valid,ulos039_img01,motif tidak simetris,105,21,0.135
+valid,ulos047_img01,motif tidak simetris,874,80,4.27
+valid,ulos047_img01,motif tidak simetris,96,161,0.938
+valid,ulos047_img01,motif tidak simetris,52,50,0.159
+valid,ulos047_img01,motif tidak simetris,48,42,0.124
+valid,ulos047_img01,motif tidak simetris,46,80,0.228
+valid,ulos047_img01,motif tidak simetris,42,76,0.193
+valid,ulos048_img01,motif tidak simetris,315,96,1.846
+valid,ulos048_img01,motif tidak simetris,393,98,2.339
+valid,ulos048_img01,motif tidak simetris,299,99,1.807
+valid,ulos048_img01,motif tidak simetris,98,44,0.26
+valid,ulos048_img01,motif tidak simetris,78,48,0.231
+valid,ulos048_img01,motif tidak simetris,242,47,0.696
+valid,ulos048_img01,motif tidak simetris,236,40,0.583
+valid,ulos048_img01,motif tidak simetris,94,42,0.24
+valid,ulos048_img01,motif tidak simetris,164,43,0.43
+valid,ulos054_img01,motif tidak simetris,938,118,6.727
+valid,ulos054_img01,motif tidak simetris,626,59,2.256
+valid,ulos054_img01,motif tidak simetris,91,40,0.219
+valid,ulos054_img01,motif tidak simetris,108,17,0.112
+valid,ulos054_img01,motif tidak simetris,571,52,1.83
+valid,ulos054_img01,motif tidak simetris,553,68,2.278
+valid,ulos054_img01,motif tidak simetris,530,82,2.671
+valid,ulos054_img01,motif tidak simetris,495,30,0.906
+valid,ulos058_img01,motif tidak simetris,919,226,12.677
+valid,ulos071_img01,motif tidak simetris,132,42,0.342
+valid,ulos071_img01,motif tidak simetris,42,36,0.091
+valid,ulos071_img01,motif tidak simetris,64,29,0.113
+valid,ulos071_img01,motif tidak simetris,408,30,0.759
+valid,ulos071_img01,motif tidak simetris,434,29,0.769
+valid,ulos071_img01,motif tidak simetris,416,19,0.482
+valid,ulos071_img01,motif tidak simetris,406,18,0.434
+valid,ulos071_img01,motif tidak simetris,497,30,0.91
+valid,ulos071_img01,motif tidak simetris,108,28,0.181
+valid,ulos074_img01,motif tidak simetris,196,86,1.026
+valid,ulos074_img01,motif tidak simetris,157,60,0.575
+valid,ulos074_img01,motif tidak simetris,220,70,0.938
+valid,ulos074_img01,motif tidak simetris,134,89,0.728
+valid,ulos074_img01,motif tidak simetris,224,84,1.155
+valid,ulos083_img01,motif tidak simetris,140,66,0.566
+valid,ulos084_img01,lidi lepas,179,232,2.54
+valid,ulos084_img03,lidi lepas,66,112,0.449
+valid,ulos084_img03,lidi lepas,86,127,0.663
+valid,ulos086_img01,motif tidak simetris,34,28,0.06
+valid,ulos086_img01,motif tidak simetris,39,28,0.065
+valid,ulos086_img01,motif tidak simetris,33,28,0.056
+valid,ulos086_img01,motif tidak simetris,21,18,0.022
+valid,ulos090_img01,warna tidak konsisten,92,56,0.31
+valid,ulos090_img01,warna tidak konsisten,140,47,0.402
+valid,ulos090_img01,warna tidak konsisten,114,54,0.379
+valid,ulos090_img01,warna tidak konsisten,90,22,0.122
+valid,ulos090_img01,warna tidak konsisten,44,30,0.08
+valid,ulos109_img01,motif tidak simetris,76,33,0.153
+valid,ulos109_img01,motif tidak simetris,44,24,0.065
+valid,ulos112_img01,warna tidak konsisten,211,128,1.648
+valid,ulos116_img01,warna tidak konsisten,202,90,1.116
+valid,ulos116_img01,warna tidak konsisten,145,93,0.823
+valid,ulos119_img01,warna tidak konsisten,98,102,0.616
+valid,ulos126_img01,motif tidak simetris,180,50,0.542
+valid,ulos126_img01,motif tidak simetris,338,64,1.322
+valid,ulos127_img01,motif tidak simetris,50,23,0.07
+valid,ulos149_img01,warna tidak konsisten,126,162,1.247
+valid,ulos149_img01,warna tidak konsisten,150,286,2.605
+valid,ulos149_img10,warna tidak konsisten,170,146,1.514
+valid,ulos149_img10,warna tidak konsisten,118,128,0.918
+test,20261003_105254,lidi lepas,31,84,0.16
+test,20261003_105254,lidi lepas,26,189,0.306
+test,20261003_105254,lidi lepas,18,161,0.182
+test,20261003_105254,lidi lepas,22,142,0.194
+test,20261003_105254,lidi lepas,14,27,0.023
+test,20261003_105430,motif tidak simetris,121,62,0.454
+test,20261106_145841,lidi lepas,111,60,0.403
+test,20261106_145841,lidi lepas,38,48,0.11
+test,20261106_145841,lidi lepas,161,53,0.521
+test,20261106_145842,lidi lepas,166,68,0.686
+test,20261106_145842,lidi lepas,107,58,0.376
+test,20261106_150555,lidi lepas,578,44,1.554
+test,20261106_150556,lidi lepas,146,22,0.196
+test,20261106_150556,lidi lepas,189,18,0.202
+test,20261106_150556,lidi lepas,174,28,0.292
+test,20261106_150556,lidi lepas,172,28,0.298
+test,20261106_150556,lidi lepas,190,24,0.278
+test,20261106_150600,lidi lepas,352,47,1.008
+test,20261106_150600,lidi lepas,290,45,0.795
+test,20261106_150600,lidi lepas,263,29,0.466
+test,20261106_150600,lidi lepas,123,24,0.176
+test,20261106_150705,warna tidak konsisten,242,164,2.422
+test,20261106_150705,warna tidak konsisten,224,164,2.24
+test,20261106_150705,warna tidak konsisten,184,66,0.738
+test,20261106_150705,warna tidak konsisten,134,50,0.407
+test,20261106_153228,lidi lepas,95,16,0.093
+test,20261106_153228,lidi lepas,57,17,0.059
+test,20261106_153245,lidi lepas,88,13,0.069
+test,20261106_153245,lidi lepas,86,13,0.068
+test,20261127_150406,warna tidak konsisten,436,321,8.552
+test,20261127_150406,warna tidak konsisten,423,166,4.273
+test,20261127_150501,warna tidak konsisten,186,91,1.036
+test,20261127_150626,warna tidak konsisten,90,75,0.41
+test,20261127_150633,warna tidak konsisten,102,74,0.463
+test,20261127_150633,warna tidak konsisten,111,122,0.83
+test,20261127_150651,warna tidak konsisten,101,85,0.524
+test,20261127_150651,warna tidak konsisten,92,56,0.314
+test,20261127_150954,lidi lepas,286,22,0.375
+test,20261127_151027,lidi lepas,296,30,0.534
+test,20261127_151027,lidi lepas,300,26,0.467
+test,RHo-Tenun-188-,warna tidak konsisten,86,122,0.644
+test,Si-Tenun-11-,warna tidak konsisten,259,126,1.992
+test,ulos003_img01,lidi lepas,272,31,0.514
+test,ulos003_img01,lidi lepas,532,34,1.103
+test,ulos004_img01,motif tidak simetris,160,488,4.771
+test,ulos009_img01,motif tidak simetris,1158,64,4.559
+test,ulos009_img01,motif tidak simetris,1114,110,7.476
+test,ulos009_img01,motif tidak simetris,1049,58,3.681
+test,ulos009_img01,motif tidak simetris,954,48,2.767
+test,ulos009_img01,motif tidak simetris,901,66,3.602
+test,ulos043_img01,motif tidak simetris,65,48,0.192
+test,ulos043_img01,motif tidak simetris,130,34,0.271
+test,ulos043_img01,motif tidak simetris,104,36,0.233
+test,ulos049_img01,motif tidak simetris,60,52,0.192
+test,ulos049_img01,motif tidak simetris,60,52,0.192
+test,ulos051_img01,motif tidak simetris,677,64,2.665
+test,ulos077_img01,motif tidak simetris,1200,450,32.959
+test,ulos091_img01,motif tidak simetris,262,40,0.648
+test,ulos096_img01,warna tidak konsisten,34,32,0.065
+test,ulos097_img01,motif tidak simetris,80,50,0.246
+test,ulos097_img01,motif tidak simetris,34,14,0.029
+test,ulos097_img01,motif tidak simetris,22,40,0.054
+test,ulos097_img01,motif tidak simetris,47,33,0.095
+test,ulos104_img01,warna tidak konsisten,216,172,2.261
+test,ulos143_img01,motif tidak simetris,126,68,0.529
+test,ulos149_img02,lidi lepas,312,225,4.278

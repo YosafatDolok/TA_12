@@ -1,0 +1,5 @@
+dataset,split,jumlah_citra,foto_asli_unik,citra_cacat,citra_normal,near_duplicate_dgn_train,subset_bersih,total_anotasi,anotasi_lidi lepas,citra_berisi_lidi lepas,anotasi_motif tidak simetris,citra_berisi_motif tidak simetris,anotasi_warna tidak konsisten,citra_berisi_warna tidak konsisten
+1280,train,1116,372,672,444,-,-,1856,812,231,588,246,456,201
+1280,valid,106,106,70,36,44,62,241,98,26,78,22,65,23
+1280,test,53,53,32,21,20,33,66,30,12,20,10,16,10
+1280,TOTAL,1275,531,774,501,64,95,2163,940,269,686,278,537,234

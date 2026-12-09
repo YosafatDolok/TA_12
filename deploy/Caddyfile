@@ -1,0 +1,9 @@
+# Caddy mengambil sertifikat HTTPS gratis (Let's Encrypt) untuk DOMAIN secara otomatis.
+{$DOMAIN} {
+	# Batas ini lebih besar dari batas Laravel (10 MB), supaya foto yang terlalu besar
+	# tetap ditolak oleh validasi Laravel (HTTP 422), sama seperti saat pengujian.
+	request_body {
+		max_size 25MB
+	}
+	reverse_proxy backend:8000
+}

@@ -74,12 +74,18 @@ Dataset tidak disertakan di repository karena ukurannya besar. Ekspor dataset da
 
 | Skrip | Fungsi |
 | --- | --- |
+| `common.py` | Pengaturan bersama: lokasi folder, daftar eksperimen, aturan foto kembar |
+| `dataset_stats.py` | Statistik dataset per *split*: jumlah citra, foto cacat/normal, anotasi per kelas, ukuran kotak, foto kembar |
 | `train.py` | Eksperimen 1 (640 piksel) |
 | `train1280.py` | Eksperimen 2 (1280 piksel) |
 | `make_noaug1280.py` lalu `train1280_noaug.py` | Eksperimen 3 (1280 piksel tanpa augmentasi) |
 | `resume1280.py`, `resume_noaug.py` | Melanjutkan pelatihan dari `last.pt` |
+| `compare_runs.py` | Grafik dan tabel perbandingan pelatihan antar eksperimen |
 | `eval_exp.py` | Metrik deteksi + keputusan QC per foto + indeks Youden, contoh `python eval_exp.py valid 1280` |
-| `api_test.py` | Pengujian konsistensi dan waktu respons layanan model |
+| `predict_samples.py` | Contoh foto dengan kotak *ground truth* dan prediksi |
+| `api_test.py` | Pengujian konsistensi dan waktu respons layanan model, juga untuk folder foto uji lapangan |
 | `backend_test.py` | Pengujian black-box backend |
+
+Semua keluaran tersimpan di `training/results/`. Urutan dan contoh perintah lengkap ada di `training/README.md`.
 
 Pasang dependensi dengan `pip install -r training/requirements.txt` setelah memasang PyTorch versi CUDA (lihat komentar di berkas tersebut).

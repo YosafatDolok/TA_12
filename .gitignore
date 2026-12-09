@@ -14,6 +14,12 @@ training/ulos/
 training/ulos1280/
 training/ulos_noaug/
 training/ulos1280_noaug/
+training/ulos_cls/
+training/latar_kosong/
+training/minc_raw/
+training/dataset_per_kelas/
+training/dataset_per_kelas_augmentasi/
+training/dataset_per_motif/
 training/ulos.zip
 training/runs/
 training/yolo26s.pt
@@ -21,6 +27,7 @@ training/yolo26s.pt
 # Semua bobot model diabaikan, kecuali model final yang dipakai sistem
 *.pt
 !model_service/best.pt
+!model_service/ulos_cls.pt
 
 # ---------- Backend (Laravel) ----------
 # .env berisi kata sandi dan APP_KEY: JANGAN pernah di-commit
@@ -46,3 +53,8 @@ Thumbs.db
 
 # Skrip pengunggah lokal
 push_to_github.bat
+
+# ---------- Deploy ----------
+# Rahasia server dan kunci SSH: JANGAN pernah di-commit
+deploy/.env
+deploy/*.key

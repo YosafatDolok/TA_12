@@ -1,0 +1,11 @@
+kelas,IoU,anotasi,AP,precision_conf0.01,recall_conf0.01,recall_maks_conf0.001
+lidi lepas,0.5,30,0.0144,0.0526,0.0667,0.0667
+lidi lepas,0.3,30,0.018,0.0526,0.0667,0.1333
+motif tidak simetris,0.5,20,0.0091,0.0476,0.05,0.15
+motif tidak simetris,0.3,20,0.0098,0.0476,0.05,0.15
+warna tidak konsisten,0.5,16,0.2577,0.1875,0.375,0.4375
+warna tidak konsisten,0.3,16,0.3157,0.2188,0.4375,0.5625
+semua cacat (tanpa kelas),0.5,66,0.0665,0.1099,0.1515,0.197
+semua cacat (tanpa kelas),0.3,66,0.0813,0.1209,0.1667,0.2576
+mAP (rata-rata 3 kelas),0.5,,0.0937,,,
+mAP (rata-rata 3 kelas),0.3,,0.1145,,,

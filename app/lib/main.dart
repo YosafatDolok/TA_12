@@ -1,24 +1,29 @@
 import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
+import 'screens/login_screen.dart';
+import 'services/auth_service.dart';
+import 'widgets/batak_ornament.dart';
 
-void main() => runApp(const UlosQcApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await AuthService.load(); // token tersimpan -> langsung ke beranda
+  runApp(const UlosQcApp());
+}
 
 class UlosQcApp extends StatelessWidget {
   const UlosQcApp({super.key});
 
-  // Tiga Warna Batak (Tiga Bolit / Warna Gorga):
-  // 1. Narara (Merah Batak) : Simbol kehidupan & keberanian
-  // 2. Nabirong (Hitam)     : Simbol wibawa & ketegasan
-  // 3. Nabontar (Putih)     : Simbol kemurnian & kejujuran
-  static const Color batakRed = Color(0xFF8B1E2D);
-  static const Color batakBlack = Color(0xFF1C1C1E);
-  static const Color batakWhite = Color(0xFFFFFFFF);
-  static const Color batakBg = Color(0xFFF9F9FA);
+  // warna Batak: merah, hitam, putih
+  static const Color batakRed = BatakColors.red;
+  static const Color batakBlack = BatakColors.black;
+  static const Color batakWhite = BatakColors.white;
+  static const Color batakBg = BatakColors.background;
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Ulos QC',
+      title: 'Mata Tonun',
+      navigatorKey: appNavigatorKey,
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
@@ -63,7 +68,8 @@ class UlosQcApp extends StatelessWidget {
         outlinedButtonTheme: OutlinedButtonThemeData(
           style: OutlinedButton.styleFrom(
             foregroundColor: batakBlack,
-            side: const BorderSide(color: Color(0xFFD1D1D6), width: 1.5),
+            side: const BorderSide(color: batakBlack, width: 1.2),
+            backgroundColor: batakWhite,
             padding: const EdgeInsets.symmetric(vertical: 12),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(8),
@@ -75,7 +81,7 @@ class UlosQcApp extends StatelessWidget {
           ),
         ),
       ),
-      home: const HomeScreen(),
+      home: AuthService.isLoggedIn ? const HomeScreen() : const LoginScreen(),
     );
   }
 }

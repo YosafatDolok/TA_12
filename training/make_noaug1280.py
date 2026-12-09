@@ -1,9 +1,6 @@
-# Langkah 1: buat dataset ulos1280_noaug (eksperimen tanpa augmentasi).
-# Isinya: pembagian data dan preprocessing SAMA PERSIS dengan ulos1280 (Auto-Orient + Stretch 1280),
-# tetapi data latih hanya berisi foto ASLI. Roboflow membuat 3 salinan per foto latih
-# (1 asli + 2 hasil augmentasi); skrip ini memilih salinan yang paling mirip dengan foto mentah
-# di ulos_noaug. Data validasi dan uji disalin apa adanya.
-# Jalankan dari D:\TA_12\training dengan .venv aktif:   python make_noaug1280.py
+# Buat dataset ulos1280_noaug untuk eksperimen 3: sama dengan ulos1280,
+# tapi data latih hanya foto asli (salinan augmentasi dibuang).
+# Pakai: python make_noaug1280.py
 import re
 import shutil
 from pathlib import Path
@@ -19,7 +16,7 @@ def base(stem):  # "20261106_150556_jpg.rf.abc" -> "20261106_150556"
     return re.split(r"_(jpg|jpeg|png|webp)\.rf\.", stem, flags=re.I)[0]
 
 
-def small(img):  # stretch to 64x64 grayscale, same idea as Roboflow's Stretch resize
+def small(img):  # kecilkan ke 64x64 abu-abu untuk dibandingkan
     return np.asarray(img.convert("L").resize((64, 64), Image.BILINEAR), dtype=np.float32)
 
 
@@ -31,14 +28,14 @@ if __name__ == "__main__":
     if OUT.exists():
         raise SystemExit(f"{OUT} sudah ada. Hapus atau ganti nama folder itu dulu jika ingin membuat ulang.")
 
-    # Raw photos (no auto-orient in that export, so we try the 4 rotations)
+    # foto mentah bisa miring, jadi dicoba 4 arah
     raw = {}
     for split in ("train", "valid", "test"):
         for p in images(RAW / split / "images"):
             raw[base(p.stem)] = p
     print("Foto mentah ditemukan:", len(raw))
 
-    # Group the training copies by original photo
+    # kelompokkan salinan per foto asli
     groups = {}
     for p in images(SRC / "train" / "images"):
         groups.setdefault(base(p.stem), []).append(p)

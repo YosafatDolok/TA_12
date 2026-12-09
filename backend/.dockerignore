@@ -1,0 +1,7 @@
+vendor/
+node_modules/
+.env
+database/*.sqlite
+storage/app/public/checks/
+storage/logs/*.log
+public/storage
