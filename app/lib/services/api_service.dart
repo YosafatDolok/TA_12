@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'package:http/http.dart' as http;
+import 'package:shared_preferences/shared_preferences.dart';
 import '../models/check_result.dart';
 import 'auth_service.dart';
 
@@ -25,8 +26,45 @@ class PhotoRejectedException implements Exception {
 }
 
 class ApiService {
-  // IP laptop, HP harus satu Wi-Fi
-  static const String baseUrl = 'http://172.22.128.229:8001';
+  // alamat awal; bisa diganti dari halaman Masuk tanpa build ulang
+  static const String defaultUrl = 'http://10.68.244.10:8001';
+  static const _kServer = 'server_url';
+  static String baseUrl = defaultUrl;
+
+  // baca alamat server yang tersimpan di HP
+  static Future<void> loadServer() async {
+    final p = await SharedPreferences.getInstance();
+    baseUrl = p.getString(_kServer) ?? defaultUrl;
+  }
+
+  // rapikan isian: tambah http:// dan hapus garis miring di akhir
+  static String normalizeUrl(String input) {
+    var u = input.trim();
+    if (u.isEmpty) return defaultUrl;
+    if (!u.startsWith('http://') && !u.startsWith('https://')) u = 'http://$u';
+    while (u.endsWith('/')) {
+      u = u.substring(0, u.length - 1);
+    }
+    return u;
+  }
+
+  static Future<void> saveServer(String input) async {
+    baseUrl = normalizeUrl(input);
+    final p = await SharedPreferences.getInstance();
+    await p.setString(_kServer, baseUrl);
+  }
+
+  // cek apakah backend dapat dihubungi (route /up bawaan Laravel)
+  static Future<bool> testServer(String input) async {
+    try {
+      final res = await http
+          .get(Uri.parse('${normalizeUrl(input)}/up'))
+          .timeout(const Duration(seconds: 5));
+      return res.statusCode == 200;
+    } catch (_) {
+      return false;
+    }
+  }
 
   static Future<CheckResult> check(File image) async {
     final request = http.MultipartRequest('POST', Uri.parse('$baseUrl/api/check'))

@@ -1,6 +1,5 @@
 # Evaluasi model klasifikasi ulos vs kosong dan cari ambangnya.
 # Ambang = yang terkecil yang tidak menolak foto ulos di data validasi.
-# Pakai: python eval_cls.py
 from ultralytics import YOLO
 
 from common import RESULTS, ROOT, images, save_csv

@@ -1,5 +1,4 @@
 # Statistik dataset dari file label: jumlah foto, anotasi per kelas, ukuran kotak, foto kembar.
-# Pakai: python dataset_stats.py [640|1280|1280noaug|raw]
 import statistics
 import sys
 
@@ -71,7 +70,7 @@ def stats_for(key):
             tot[k] = sum(vals) if vals else "-"
     rows.append(tot)
 
-    print(f"\n=== Dataset {key}  ({data_dir})")
+    print(f"\ndataset {key} ({data_dir})")
     print(f"{'split':6s} {'citra':>6s} {'asli':>5s} {'cacat':>6s} {'normal':>7s} {'twin':>5s} {'bersih':>7s} "
           + " ".join(f"{n[:12]:>12s}" for n in CLASS_NAMES) + f" {'total':>6s}")
     for r in rows:

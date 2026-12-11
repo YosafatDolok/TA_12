@@ -99,7 +99,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
       appBar: batakAppBar(title: 'Riwayat Pemeriksaan'),
       body: Column(
         children: [
-          // Filter status
+          // filter status
           Padding(
             padding: const EdgeInsets.fromLTRB(12, 10, 12, 4),
             child: Row(

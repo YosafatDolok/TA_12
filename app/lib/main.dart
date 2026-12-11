@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 import 'screens/home_screen.dart';
 import 'screens/login_screen.dart';
 import 'services/auth_service.dart';
+import 'services/api_service.dart';
 import 'widgets/batak_ornament.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await ApiService.loadServer(); // alamat server yang tersimpan
   await AuthService.load(); // token tersimpan -> langsung ke beranda
   runApp(const UlosQcApp());
 }

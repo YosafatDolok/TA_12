@@ -1,7 +1,6 @@
 # Susun dataset klasifikasi ulos vs kosong.
 # Kosong = foto latar tanpa ulos dari MINC-2500 + folder latar_kosong (kalau ada).
 # Perlu: pip install datasets
-# Pakai: python make_cls_dataset.py
 import random
 import shutil
 
@@ -62,7 +61,7 @@ if __name__ == "__main__":
     rng = random.Random(0)
     count = {}
 
-    # 1) ulos, split sama dengan dataset deteksi
+    # ulos, split sama dengan dataset deteksi
     src = ROOT / "ulos1280_noaug"
     for split, out_split in (("train", "train"), ("valid", "val"), ("test", "test")):
         for p in images(src / split / "images"):
@@ -71,7 +70,7 @@ if __name__ == "__main__":
             shutil.copy(p, dst)
             count[(out_split, "ulos")] = count.get((out_split, "ulos"), 0) + 1
 
-    # 2a) kosong dari MINC-2500
+    # kosong dari MINC-2500
     get_minc()
     for cat in KEEP:
         files = images(MINC_CACHE / cat)
@@ -84,7 +83,7 @@ if __name__ == "__main__":
                 count[(split, "kosong")] = count.get((split, "kosong"), 0) + 1
             start += N_PER_CAT[split]
 
-    # 2b) kosong dari foto sendiri (70% latih, 15% validasi, 15% uji)
+    # kosong dari foto sendiri (70% latih, 15% validasi, 15% uji)
     own = images(OWN)
     if not own:
         print(f"PERINGATAN: folder {OWN} kosong. Disarankan menambahkan 100-150 foto latar kosong sendiri.")

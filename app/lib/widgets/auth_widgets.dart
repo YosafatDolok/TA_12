@@ -1,8 +1,8 @@
-// Komponen bersama halaman Masuk dan Daftar.
+// widget untuk halaman masuk dan daftar
 import 'package:flutter/material.dart';
 import 'batak_ornament.dart';
 
-/// Kepala kartu: logo, nama aplikasi, dan pita gorga (sama dengan beranda).
+// header kartu (logo, nama app, gorga)
 class AuthHeader extends StatelessWidget {
   const AuthHeader({super.key, required this.title, required this.subtitle});
   final String title;
@@ -50,7 +50,7 @@ class AuthHeader extends StatelessWidget {
   }
 }
 
-/// Kartu putih berisi kepala + formulir.
+// kartu form
 class AuthCard extends StatelessWidget {
   const AuthCard({super.key, required this.header, required this.children});
   final Widget header;
@@ -103,7 +103,7 @@ InputDecoration authInput(String label, IconData icon, {Widget? suffix}) {
   );
 }
 
-/// Kotak pesan galat di atas tombol (merah muda, ikon merah).
+// kotak pesan error
 class AuthError extends StatelessWidget {
   const AuthError(this.message, {super.key});
   final String message;
@@ -132,7 +132,7 @@ class AuthError extends StatelessWidget {
   }
 }
 
-/// Ubah galat jaringan menjadi kalimat yang mudah dipahami.
+// ubah error jaringan jadi pesan yang gampang dibaca
 String authErrorText(Object e) {
   final s = e.toString();
   if (s.contains('SocketException') || s.contains('ClientException')) {

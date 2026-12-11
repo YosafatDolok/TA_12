@@ -1,5 +1,4 @@
 # Simpan contoh foto dengan kotak (hijau = label, merah = prediksi).
-# Pakai: python predict_samples.py [exp] [split] [--n N] [--photos ...] [--folder ...] [--conf C]
 import argparse
 import random
 from pathlib import Path

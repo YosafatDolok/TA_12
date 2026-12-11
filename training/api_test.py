@@ -1,6 +1,5 @@
 # Uji API layanan model: kirim foto uji ke /predict, bandingkan dengan label
 # dan dengan model yang dijalankan langsung, lalu catat waktu respons.
-# Pakai: python api_test.py [folder_foto]
 import csv
 import statistics
 import sys
@@ -67,21 +66,21 @@ if __name__ == "__main__":
 
     rejected = sum(r["status_api"] == "Tidak Lolos QC" for r in rows)
     same = sum(r["sama"] for r in rows)
-    print("\n===== SUMMARY =====")
+    print("\nhasil:")
     print(f"Folder: {img_dir}")
-    print(f"Photos sent: {len(rows)}, model_version: {rows[0]['versi_model']}")
+    print(f"Foto dikirim: {len(rows)}, versi model: {rows[0]['versi_model']}")
     if lbl_dir is not None:
         n_def = sum(r["label"] == "cacat" for r in rows)
         n_ok = len(rows) - n_def
         caught = sum(r["label"] == "cacat" and r["status_api"] == "Tidak Lolos QC" for r in rows)
         wrong_rej = sum(r["label"] == "normal" and r["status_api"] == "Tidak Lolos QC" for r in rows)
-        print(f"  ({n_def} defect, {n_ok} normal)")
-        print(f"Defect photos caught (Tidak Lolos QC): {caught}/{n_def}")
-        print(f"Normal photos wrongly rejected:        {wrong_rej}/{n_ok}")
+        print(f"  ({n_def} cacat, {n_ok} normal)")
+        print(f"Foto cacat tertangkap: {caught}/{n_def}")
+        print(f"Foto normal salah ditolak: {wrong_rej}/{n_ok}")
     else:
-        print(f"Photos judged Tidak Lolos QC: {rejected}/{len(rows)}  (no labels: check each photo by eye)")
-    print(f"API decision same as direct model run: {same}/{len(rows)}")
-    print(f"Response time ms: mean {statistics.mean(times):.1f}, median {statistics.median(times):.1f}, "
-          f"min {min(times):.1f}, max {max(times):.1f}")
-    print("(first request includes model warm-up)")
-    print("Saved:", out_csv)
+        print(f"Foto Tidak Lolos QC: {rejected}/{len(rows)} (tidak ada label, cek manual)")
+    print(f"Keputusan API sama dengan model langsung: {same}/{len(rows)}")
+    print(f"Waktu respons (ms): rata-rata {statistics.mean(times):.1f}, median {statistics.median(times):.1f}, "
+          f"min {min(times):.1f}, maks {max(times):.1f}")
+    print("(request pertama termasuk pemanasan model)")
+    print("Disimpan:", out_csv)

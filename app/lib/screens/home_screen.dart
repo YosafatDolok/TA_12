@@ -390,7 +390,7 @@ class _HomeScreenState extends State<HomeScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            // Kepala halaman bercorak
+            // header
             Container(
               decoration: BoxDecoration(
                 color: BatakColors.black,
@@ -442,7 +442,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
             ),
             const SizedBox(height: 14),
-            // Area Foto / Placeholder
+            // area foto
             Container(
               height: 270,
               decoration: BoxDecoration(
@@ -516,7 +516,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 14),
 
-            // Tombol Kamera & Galeri
+            // tombol kamera dan galeri
             Row(
               children: [
                 Expanded(
@@ -538,7 +538,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 12),
 
-            // Tombol Aksi Periksa
+            // tombol periksa
             FilledButton.icon(
               onPressed: (_image == null || _loading) ? null : _check,
               icon: _loading
@@ -580,7 +580,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
             const SizedBox(height: 18),
 
-            // Kartu Petunjuk Pengambilan Foto
+            // petunjuk ambil foto
             Container(
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(

@@ -8,15 +8,15 @@ DATA_DIR = r"D:\TA_12\training\ulos"
 
 if __name__ == "__main__":  # perlu di Windows
     if not torch.cuda.is_available():
-        raise SystemExit("GPU not detected: install the CUDA build of PyTorch first (see setup steps).")
-    print("Training on:", torch.cuda.get_device_name(0))
+        raise SystemExit("GPU tidak terdeteksi, pasang dulu PyTorch versi CUDA")
+    print("GPU:", torch.cuda.get_device_name(0))
 
     # perbaiki path di data.yaml dari Roboflow
     p = DATA_DIR + r"\data.yaml"
     d = yaml.safe_load(open(p))
     d.update(path=DATA_DIR, train="train/images", val="valid/images", test="test/images")
     yaml.safe_dump(d, open(p, "w"), sort_keys=False)
-    print("Classes:", d["names"])
+    print("Kelas:", d["names"])
 
     model = YOLO("yolo26s.pt")  # mulai dari bobot awal
     model.train(

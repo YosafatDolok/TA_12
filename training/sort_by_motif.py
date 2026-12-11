@@ -1,6 +1,6 @@
 # Salin foto ke folder per motif berdasarkan nama file.
 # Foto yang namanya tidak ada motifnya masuk ke belum_diketahui.
-# Jalankan sort_by_class.py dulu. Pakai: python sort_by_motif.py
+# Jalankan sort_by_class.py dulu.
 import csv
 import re
 import shutil

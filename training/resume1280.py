@@ -1,5 +1,4 @@
 # Lanjutkan training eksperimen 2 dari last.pt.
-# Pakai: python resume1280.py [workers]
 import sys
 import torch
 from ultralytics import YOLO
@@ -11,5 +10,5 @@ if __name__ == "__main__":  # perlu di Windows
         ckpt = torch.load(LAST, map_location="cpu", weights_only=False)
         ckpt["train_args"]["workers"] = int(sys.argv[1])
         torch.save(ckpt, LAST)
-        print("Workers set to", sys.argv[1])
+        print("workers diganti jadi", sys.argv[1])
     YOLO(LAST).train(resume=True)

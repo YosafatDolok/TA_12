@@ -55,7 +55,7 @@ class _ResultScreenState extends State<ResultScreen> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          // Banner Status QC
+          // status QC
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             decoration: BoxDecoration(
@@ -100,7 +100,7 @@ class _ResultScreenState extends State<ResultScreen> {
           ),
           const SizedBox(height: 16),
 
-          // Pengaturan tampilan kotak deteksi
+          // pilihan tampilan kotak
           if (widget.result.detections.isNotEmpty) ...[
             Wrap(
               spacing: 8,
@@ -138,7 +138,7 @@ class _ResultScreenState extends State<ResultScreen> {
             const SizedBox(height: 8),
           ],
 
-          // Foto dengan Bounding Box & Label Persentase (ketuk untuk memperbesar)
+          // foto + kotak deteksi, bisa diketuk untuk zoom
           GestureDetector(
             onTap: _openZoom,
             child: ClipRRect(
@@ -213,7 +213,7 @@ class _ResultScreenState extends State<ResultScreen> {
           ),
           const SizedBox(height: 16),
 
-          // Daftar Cacat Terdeteksi
+          // daftar cacat
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -316,7 +316,7 @@ class _ResultScreenState extends State<ResultScreen> {
         ),
         child: Row(
           children: [
-            // Nomor Urut
+            // nomor
             Container(
               width: 28,
               height: 28,
@@ -336,7 +336,7 @@ class _ResultScreenState extends State<ResultScreen> {
             ),
             const SizedBox(width: 12),
 
-            // Nama Cacat & Catatan
+            // nama cacat
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -362,7 +362,7 @@ class _ResultScreenState extends State<ResultScreen> {
               ),
             ),
 
-            // Persentase
+            // persen
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
               decoration: BoxDecoration(
@@ -407,13 +407,13 @@ class BoxPainter extends CustomPainter {
         d.box[3] * size.height,
       );
 
-      // 1. Lapisan transparan (fill) di dalam area cacat
+      // isi kotak transparan
       final fillPaint = Paint()
         ..style = PaintingStyle.fill
         ..color = color.withOpacity(isSelected ? 0.35 : 0.18);
       canvas.drawRect(rect, fillPaint);
 
-      // 2. Garis batas kotak (stroke)
+      // garis kotak
       final strokePaint = Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = isSelected ? 3.5 : 2.5
@@ -421,7 +421,7 @@ class BoxPainter extends CustomPainter {
       canvas.drawRect(rect, strokePaint);
 
       if (isSelected) {
-        // Outline tambahan luar jika sedang di-highlight
+        // garis luar kalau dipilih
         final outerPaint = Paint()
           ..style = PaintingStyle.stroke
           ..strokeWidth = 1.5
@@ -429,7 +429,7 @@ class BoxPainter extends CustomPainter {
         canvas.drawRect(rect.inflate(2), outerPaint);
       }
 
-      // 3. label nomor & persentase di pojok atas kotak
+      // label nomor + persen
       final percent = (d.confidence * 100).round();
       final labelText = '#${i + 1} $percent%';
 
@@ -452,7 +452,7 @@ class BoxPainter extends CustomPainter {
       final badgeW = textPainter.width + (paddingH * 2);
       final badgeH = textPainter.height + (paddingV * 2);
 
-      // Posisi badge: di atas garis kotak, atau di dalam jika terlalu mepet tepi atas
+      // label di atas kotak, masuk ke dalam kalau mepet atas
       double badgeX = rect.left;
       double badgeY = rect.top - badgeH;
       if (badgeY < 0) {
@@ -483,7 +483,7 @@ class BoxPainter extends CustomPainter {
   bool shouldRepaint(covariant BoxPainter old) => true;
 }
 
-/// Halaman foto layar penuh: cubit (pinch) untuk memperbesar, geser untuk berpindah.
+// foto layar penuh, bisa di-zoom
 class PhotoZoomScreen extends StatelessWidget {
   final CheckResult result;
   final Set<int> visible;

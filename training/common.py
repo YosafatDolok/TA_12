@@ -1,4 +1,4 @@
-# Pengaturan dan fungsi yang dipakai bersama oleh skrip training/evaluasi.
+# Pengaturan dan fungsi yang dipakai bersama oleh skrip training/evaluasi
 import csv
 import re
 from datetime import datetime

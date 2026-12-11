@@ -1,6 +1,5 @@
 # Buat dataset ulos1280_noaug untuk eksperimen 3: sama dengan ulos1280,
 # tapi data latih hanya foto asli (salinan augmentasi dibuang).
-# Pakai: python make_noaug1280.py
 import re
 import shutil
 from pathlib import Path
@@ -81,7 +80,7 @@ if __name__ == "__main__":
 
     n_img = len(images(OUT / "train" / "images"))
     n_ann = sum(1 for f in (OUT / "train" / "labels").glob("*.txt") for ln in f.read_text().splitlines() if ln.strip())
-    print("\nSELESAI")
+    print("\nselesai")
     print("Data latih tanpa augmentasi:", n_img, "citra (harus 372)")
     print("Validasi:", len(images(OUT / "valid" / "images")), "| Uji:", len(images(OUT / "test" / "images")))
     print("Anotasi data latih:", n_ann)

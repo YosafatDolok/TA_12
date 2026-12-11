@@ -1,5 +1,4 @@
 # Training model klasifikasi ulos vs kosong (YOLO26n-cls, 224 px).
-# Pakai: python train_cls.py
 from ultralytics import YOLO
 
 from common import ROOT

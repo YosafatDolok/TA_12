@@ -1,5 +1,4 @@
-# Uji black-box backend Laravel (tanpa HP).
-# Pakai: python backend_test.py  (hasil di backend_test_results.csv)
+# Uji black-box backend Laravel (tanpa HP)
 import csv
 import io
 import subprocess
@@ -32,16 +31,16 @@ def is_up(url):
 
 def ensure_up(name, url, start_cmd, wait=120):
     if is_up(url):
-        print(f"{name}: already running")
+        print(f"{name}: sudah jalan")
         return
-    print(f"{name}: not running, starting it in a new window...")
+    print(f"{name}: belum jalan, dibuka di jendela baru...")
     subprocess.Popen(start_cmd, shell=True)
     for _ in range(wait):
         time.sleep(1)
         if is_up(url):
-            print(f"{name}: running")
+            print(f"{name}: sudah jalan")
             return
-    raise SystemExit(f"{name} did not start. Check its window for the error message.")
+    raise SystemExit(f"{name} gagal jalan, cek error di jendelanya")
 
 
 def stop_port(port):
@@ -60,7 +59,7 @@ def find_photo(name):
         hits = sorted(folder.glob(name + "*")) if folder.exists() else []
         if hits:
             return hits[0]
-    raise SystemExit(f"Photo {name} not found")
+    raise SystemExit(f"Foto {name} tidak ketemu")
 
 
 def like_app(path):
@@ -178,15 +177,15 @@ if __name__ == "__main__":
            str(body(r).get("message", body(r)))[:100], ms)
 
     # 5. model service mati
-    print("\nStopping the model service for scenario 5...")
+    print("\nmematikan model service untuk skenario 5...")
     stop_port(8000)
     if is_up(f"{MODEL_SERVICE}/docs"):
-        raise SystemExit("Could not stop the model service on port 8000.")
+        raise SystemExit("model service di port 8000 tidak bisa dimatikan")
     d = like_app(find_photo(NORMAL_PHOTO))
     r, ms = post_check(NORMAL_PHOTO + ".jpg", d, "image/jpeg")
     record(5, "Layanan model tidak aktif", "503", r.status_code, r.status_code == 503,
            str(body(r).get("message", body(r)))[:100], ms)
-    print("Starting the model service again...")
+    print("menyalakan lagi model service...")
     ensure_up("Model service", f"{MODEL_SERVICE}/docs", START_MODEL)
 
     # 6. daftar riwayat
@@ -233,7 +232,7 @@ if __name__ == "__main__":
         w = csv.DictWriter(f, fieldnames=rows[0].keys())
         w.writeheader()
         w.writerows(rows)
-    print("\n===== SUMMARY =====")
+    print("\nhasil:")
     for x in rows:
         print(f"{x['no']}. {x['skenario']} | harapan: {x['diharapkan']} | HTTP {x['kode_http']} | "
               f"{x['sesuai']} | {x['keterangan']}" + (f" | {x['waktu_ms']} ms" if x['waktu_ms'] != '' else ""))

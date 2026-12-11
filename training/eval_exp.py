@@ -1,5 +1,4 @@
 # Evaluasi satu eksperimen: metrik deteksi + keputusan QC per foto (J Youden).
-# Pakai: python eval_exp.py <valid|test> <640|1280|1280noaug>
 # Hasil disimpan di folder results.
 import sys
 
@@ -40,8 +39,8 @@ def qc_confusion_png(truth, best_conf, conf, title, path):
 
 def table(title, subset, truth, best_conf, rows):
     n_def, n_ok = sum(truth), len(truth) - sum(truth)
-    print(f"\n{title}: {len(truth)} photos ({n_def} defect, {n_ok} normal)")
-    print(" conf | accuracy | defect caught    | normal wrongly rejected | Youden J")
+    print(f"\n{title}: {len(truth)} foto ({n_def} cacat, {n_ok} normal)")
+    print(" conf | akurasi  | cacat tertangkap | normal salah ditolak    | J Youden")
     for c in THRESHOLDS:
         pred = [b >= c for b in best_conf]
         tp = sum(t and q for t, q in zip(truth, pred))
@@ -65,14 +64,14 @@ if __name__ == "__main__":
     data_name, run_name, imgsz = EXP[key]
     data_dir = ROOT / data_name
     model = YOLO(str(ROOT / "runs" / run_name / "weights" / "best.pt"))
-    print(f"=== Experiment imgsz={imgsz}, split={split}, model=runs\\{run_name}\\weights\\best.pt")
+    print(f"eksperimen imgsz={imgsz}, split={split}, model=runs\\{run_name}\\weights\\best.pt")
     tag = f"eval_{key}_{split}"
 
-    # 1) metrik deteksi
+    # metrik deteksi
     m = model.val(data=str(data_dir / "data.yaml"), split="val" if split == "valid" else split,
                   imgsz=imgsz, batch=2, workers=0, plots=True, verbose=True,
                   project=str(RESULTS), name=f"{tag}_ultralytics", exist_ok=True)
-    print(f"\nDETECTION {split}: P={m.box.mp:.3f} R={m.box.mr:.3f} mAP50={m.box.map50:.4f} mAP50-95={m.box.map:.4f}")
+    print(f"\ndeteksi {split}: P={m.box.mp:.3f} R={m.box.mr:.3f} mAP50={m.box.map50:.4f} mAP50-95={m.box.map:.4f}")
     det = [{"kelas": "semua", "precision": round(float(m.box.mp), 4), "recall": round(float(m.box.mr), 4),
             "mAP50": round(float(m.box.map50), 4), "mAP50_95": round(float(m.box.map), 4)}]
     for i, c in enumerate(m.box.ap_class_index):
@@ -84,7 +83,7 @@ if __name__ == "__main__":
         d["f1"] = round(2 * p * r / (p + r), 4) if p + r else 0.0
     print("Disimpan:", save_csv(RESULTS / f"{tag}_detection.csv", det))
 
-    # 2) keputusan QC per foto
+    # keputusan QC per foto
     train_stamps, train_ids = train_index(data_dir)
     imgs = images(data_dir / split / "images")
     truth, best_conf, clean, photos = [], [], [], []
@@ -100,9 +99,9 @@ if __name__ == "__main__":
                        "conf_tertinggi": round(bc, 4), "subset_bersih": cl})
 
     qc = []
-    table(f"QC {split} - ALL", "semua", truth, best_conf, qc)
+    table(f"QC {split} - semua", "semua", truth, best_conf, qc)
     keep = [i for i, ok in enumerate(clean) if ok]
-    table(f"QC {split} - CLEAN ({len(imgs) - len(keep)} near-duplicates removed)", "bersih",
+    table(f"QC {split} - bersih ({len(imgs) - len(keep)} foto kembar dibuang)", "bersih",
           [truth[i] for i in keep], [best_conf[i] for i in keep], qc)
     print("\nDisimpan:", save_csv(RESULTS / f"{tag}_qc.csv", qc))
     conf = FINAL_CONF[key]

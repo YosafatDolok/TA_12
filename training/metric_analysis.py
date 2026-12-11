@@ -1,6 +1,5 @@
 # Analisis tambahan metrik deteksi model terpilih: P/R pada conf 0,01,
 # AP pada IoU 0,5 dan 0,3, serta evaluasi tanpa membedakan kelas.
-# Pakai: python metric_analysis.py [valid]
 import sys
 
 from ultralytics import YOLO
@@ -89,7 +88,7 @@ if __name__ == "__main__":
         rows.append({"kelas": "mAP (rata-rata 3 kelas)", "IoU": t, "anotasi": "", "AP": round(sum(aps) / 3, 4),
                      "precision_conf0.01": "", "recall_conf0.01": "", "recall_maks_conf0.001": ""})
 
-    print(f"=== Analisis metrik, data {split}, model terpilih (Eksperimen 2)")
+    print(f"analisis metrik, data {split}, model eksperimen 2")
     print(f"{'kelas':28s} {'IoU':>4s} {'anot':>5s} {'AP':>7s} {'P@0,01':>7s} {'R@0,01':>7s} {'R maks':>7s}")
     for r in rows:
         f = lambda v: f"{v:7.3f}" if isinstance(v, float) else f"{str(v):>7s}"

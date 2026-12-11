@@ -1,4 +1,4 @@
-// Ornamen gorga, digambar pakai CustomPainter (tanpa file gambar).
+// ornamen gorga pakai CustomPainter
 import 'package:flutter/material.dart';
 
 class BatakColors {
@@ -10,8 +10,7 @@ class BatakColors {
   static const Color border = Color(0xFFE3DEDC);
 }
 
-/// Pita ornamen berulang: garis putih tipis, deretan segitiga merah-putih
-/// (seperti motif "gigi" pada tepi gorga), di atas dasar hitam.
+// pita gorga: segitiga merah putih di atas hitam
 class GorgaBand extends StatelessWidget {
   const GorgaBand({super.key, this.height = 12});
   final double height;
@@ -57,8 +56,7 @@ class _GorgaBandPainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-/// Latar belakang dengan kisi belah ketupat yang sangat samar,
-/// terinspirasi dari pola belah ketupat pada kain ulos.
+// latar belakang motif belah ketupat
 class GorgaBackground extends StatelessWidget {
   const GorgaBackground({super.key, required this.child});
   final Widget child;
@@ -101,8 +99,7 @@ class _DiamondLatticePainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-/// Logo aplikasi: belah ketupat bertingkat (motif ulos) dalam kotak hitam,
-/// dengan tanda centang putih di tengah sebagai simbol "lolos QC".
+// logo app: belah ketupat + centang
 class UlosLogo extends StatelessWidget {
   const UlosLogo({super.key, this.size = 40});
   final double size;
@@ -142,7 +139,7 @@ class _UlosLogoPainter extends CustomPainter {
         ..strokeWidth = s * 0.025,
     );
 
-    // gigi segitiga kecil di empat sisi luar (ornamen gorga)
+    // segitiga kecil di sisi luar
     final tooth = Paint()..color = BatakColors.red;
     final t = s * 0.05;
     for (final o in [
@@ -180,7 +177,7 @@ class _UlosLogoPainter extends CustomPainter {
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
 
-/// AppBar seragam untuk semua halaman: merah dengan pita gorga di bawahnya.
+// appbar merah + gorga
 PreferredSizeWidget batakAppBar({
   required String title,
   List<Widget>? actions,

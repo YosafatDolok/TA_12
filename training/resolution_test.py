@@ -1,6 +1,5 @@
 # Uji resolusi: foto uji diperkecil (100/75/50/25%), lalu diperiksa seperti di layanan model.
 # Foto mentah di ulos_noaug ada yang miring, jadi diputar dulu mengikuti ulos1280.
-# Pakai: python resolution_test.py
 import shutil
 import time
 
@@ -37,7 +36,7 @@ if __name__ == "__main__":
 
     summary, rows = [], []
     for s in SCALES:
-        # 1) siapkan foto pada skala ini, lalu Stretch ke 1280 seperti layanan model
+        # kecilkan foto, nanti di-stretch ke 1280 seperti di model service
         img_dir, lbl_dir = TMP / f"s{int(s * 100)}" / "images", TMP / f"s{int(s * 100)}" / "labels"
         img_dir.mkdir(parents=True, exist_ok=True)
         lbl_dir.mkdir(parents=True, exist_ok=True)
@@ -56,13 +55,13 @@ if __name__ == "__main__":
             if lbl.exists():
                 shutil.copy(lbl, lbl_dir / lbl.name)
 
-        # 2) metrik deteksi (label tetap sama karena koordinatnya ternormalisasi)
+        # metrik deteksi (label tidak berubah karena koordinatnya 0-1)
         yaml = TMP / f"s{int(s * 100)}.yaml"
         yaml.write_text(f"path: {TMP / f's{int(s * 100)}'}\ntrain: images\nval: images\n"
                         "names:\n  0: lidi lepas\n  1: motif tidak simetris\n  2: warna tidak konsisten\n")
         m = model.val(data=str(yaml), imgsz=IMGSZ, batch=2, workers=0, plots=False, verbose=False)
 
-        # 3) keputusan QC per foto dan waktu inferensi
+        # keputusan QC per foto + waktu inferensi
         truth, best, clean, times = [], [], [], []
         for p in photos:
             q = img_dir / (p.stem + ".jpg")

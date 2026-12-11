@@ -1,5 +1,4 @@
-# Bandingkan kurva training semua eksperimen dari runs\<run>\results.csv.
-# Pakai: python compare_runs.py [640 1280 1280noaug]
+# Bandingkan kurva training semua eksperimen dari runs\<run>\results.csv
 import csv
 import sys
 

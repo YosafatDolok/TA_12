@@ -1,7 +1,6 @@
 # Coba beberapa cara menaikkan hasil QC tanpa training ulang:
 # A model terpilih, B + TTA, C imgsz 1600, E gabungan eksperimen 1 dan 2.
 # Ambang dipilih di subset bersih data validasi, hasil dilaporkan di data uji.
-# Pakai: python improve_test.py
 from ultralytics import YOLO
 
 from common import RESULTS, ROOT, base, has_twin_in_train, images, read_labels, save_csv, train_index

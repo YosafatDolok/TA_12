@@ -1,5 +1,4 @@
 # Salin foto ke folder per jenis cacat (+ folder normal).
-# Pakai: python sort_by_class.py [--augmentasi] [--kotak]
 import sys
 
 import numpy as np

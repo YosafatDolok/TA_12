@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../services/api_service.dart';
 import '../services/auth_service.dart';
 import '../widgets/auth_widgets.dart';
 import '../widgets/batak_ornament.dart';
@@ -53,6 +54,78 @@ class _LoginScreenState extends State<LoginScreen> {
       if (mounted) setState(() => _error = authErrorText(e));
     } finally {
       if (mounted) setState(() => _loading = false);
+    }
+  }
+
+  Future<void> _editServer() async {
+    final ctrl = TextEditingController(text: ApiService.baseUrl);
+    String? status;
+    bool testing = false;
+
+    final saved = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => StatefulBuilder(
+        builder: (ctx, setD) => AlertDialog(
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+          title: const Text('Alamat Server'),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'Isi dengan IP laptop yang menjalankan backend, contoh: 192.168.1.5:8001',
+                style: TextStyle(fontSize: 13, height: 1.3),
+              ),
+              const SizedBox(height: 12),
+              TextField(
+                controller: ctrl,
+                keyboardType: TextInputType.url,
+                decoration: authInput('Alamat server', Icons.dns_outlined),
+              ),
+              if (status != null) ...[
+                const SizedBox(height: 10),
+                Text(status!, style: const TextStyle(fontSize: 13)),
+              ],
+            ],
+          ),
+          actions: [
+            TextButton(
+              onPressed: testing
+                  ? null
+                  : () async {
+                      setD(() {
+                        testing = true;
+                        status = 'Menghubungi server...';
+                      });
+                      final ok = await ApiService.testServer(ctrl.text);
+                      setD(() {
+                        testing = false;
+                        status = ok
+                            ? 'Server dapat dihubungi.'
+                            : 'Server tidak dapat dihubungi. Periksa alamat dan Wi-Fi.';
+                      });
+                    },
+              style: TextButton.styleFrom(foregroundColor: BatakColors.black),
+              child: const Text('Tes'),
+            ),
+            TextButton(
+              onPressed: () => Navigator.pop(ctx, false),
+              style: TextButton.styleFrom(foregroundColor: BatakColors.black),
+              child: const Text('Batal'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(ctx, true),
+              style: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10)),
+              child: const Text('Simpan'),
+            ),
+          ],
+        ),
+      ),
+    );
+
+    if (saved == true) {
+      await ApiService.saveServer(ctrl.text);
+      if (mounted) setState(() => _error = null);
     }
   }
 
@@ -126,6 +199,16 @@ class _LoginScreenState extends State<LoginScreen> {
                           child: const Text('Daftar', style: TextStyle(fontWeight: FontWeight.bold)),
                         ),
                       ],
+                    ),
+                    const Divider(height: 20),
+                    TextButton.icon(
+                      onPressed: _loading ? null : _editServer,
+                      icon: const Icon(Icons.dns_outlined, size: 18),
+                      label: Text(
+                        'Server: ${ApiService.baseUrl.replaceFirst(RegExp(r'^https?://'), '')}',
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      style: TextButton.styleFrom(foregroundColor: Colors.black54, textStyle: const TextStyle(fontSize: 12.5)),
                     ),
                   ],
                 ),
